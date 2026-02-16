@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parent & Student Portal - Excellence School</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation Header -->
+    <header class="fixed top-0 w-full bg-white shadow-md z-50">
+        <nav class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-4">
+                    <div class="text-2xl font-bold text-blue-800">
+                        <i class="fas fa-graduation-cap mr-2"></i>Excellence School
+                    </div>
+                </div>
+                <div class="hidden md:flex space-x-6">
+                    <a href="index.html" class="text-gray-700 hover:text-blue-600 transition">Home</a>
+                    <a href="about.html" class="text-gray-700 hover:text-blue-600 transition">About Us</a>
+                    <a href="academics.html" class="text-gray-700 hover:text-blue-600 transition">Academics</a>
+                    <a href="admissions.html" class="text-gray-700 hover:text-blue-600 transition">Admissions</a>
+                    <a href="student-life.html" class="text-gray-700 hover:text-blue-600 transition">Student Life</a>
+                    <a href="facilities.html" class="text-gray-700 hover:text-blue-600 transition">Facilities</a>
+                    <a href="events.html" class="text-gray-700 hover:text-blue-600 transition">Events</a>
+                    <a href="faculty.html" class="text-gray-700 hover:text-blue-600 transition">Faculty & Staff</a>
+                    <a href="achievements.html" class="text-gray-700 hover:text-blue-600 transition">Achievements</a>
+                    <a href="gallery.html" class="text-gray-700 hover:text-blue-600 transition">Gallery</a>
+                    <a href="portal.html" class="text-blue-600 font-semibold">Portal</a>
+                    <a href="index.html#contact" class="text-gray-700 hover:text-blue-600 transition">Contact</a>
+                </div>
+                <div class="flex space-x-4">
+                    <button class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition">
+                        <i class="fas fa-user-plus mr-2"></i>Apply Now
+                    </button>
+                    <button class="md:hidden text-gray-700">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="bg-gradient-to-r from-indigo-600 to-purple-600 text-white py-20 mt-16">
+        <div class="container mx-auto px-4">
+            <div class="text-center">
+                <h1 class="text-4xl md:text-5xl font-bold mb-4">Parent & Student Portal</h1>
+                <p class="text-xl opacity-90">Access your academic information and stay connected</p>
+                <div class="mt-8 flex justify-center space-x-4">
+                    <a href="index.html" class="text-indigo-200 hover:text-white transition">
+                        <i class="fas fa-home mr-2"></i>Home
+                    </a>
+                    <span class="text-indigo-200">/</span>
+                    <span class="text-white">Portal</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Login Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Portal Login</h2>
+                <p class="text-gray-600 max-w-3xl mx-auto">
+                    Choose your login type to access the portal
+                </p>
+            </div>
+
+            <!-- Login Type Tabs -->
+            <div class="flex justify-center mb-8">
+                <div class="bg-gray-100 rounded-lg p-1 inline-flex">
+                    <button onclick="showLogin('student')" id="studentTab" class="px-6 py-2 bg-indigo-600 text-white rounded-md font-semibold transition">
+                        <i class="fas fa-user-graduate mr-2"></i>Student Login
+                    </button>
+                    <button onclick="showLogin('parent')" id="parentTab" class="px-6 py-2 bg-transparent text-gray-600 rounded-md font-semibold transition">
+                        <i class="fas fa-user-friends mr-2"></i>Parent Login
+                    </button>
+                    <button onclick="showLogin('staff')" id="staffTab" class="px-6 py-2 bg-transparent text-gray-600 rounded-md font-semibold transition">
+                        <i class="fas fa-chalkboard-teacher mr-2"></i>Staff Login
+                    </button>
+                </div>
+            </div>
+
+            <!-- Student Login Form -->
+            <div id="studentLogin" class="max-w-md mx-auto">
+                <div class="bg-white rounded-lg shadow-xl p-8">
+                    <div class="text-center mb-6">
+                        <div class="bg-indigo-100 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-user-graduate text-indigo-600 text-3xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-800">Student Login</h3>
+                        <p class="text-gray-600">Access your academic information</p>
+                    </div>
+                    
+                    <form class="space-y-4">
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Student ID</label>
+                            <div class="relative">
+                                <input type="text" placeholder="Enter your Student ID" 
+                                       class="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                                <i class="fas fa-id-card absolute left-3 top-3 text-gray-400"></i>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Password</label>
+                            <div class="relative">
+                                <input type="password" placeholder="Enter your password" 
+                                       class="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                                <i class="fas fa-lock absolute left-3 top-3 text-gray-400"></i>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center justify-between">
+                            <label class="flex items-center">
+                                <input type="checkbox" class="mr-2">
+                                <span class="text-gray-600">Remember me</span>
+                            </label>
+                            <a href="#" class="text-indigo-600 hover:text-indigo-700">Forgot Password?</a>
+                        </div>
+                        
+                        <button type="button" onclick="showDashboard('student')" 
+                                class="w-full bg-indigo-600 text-white py-3 rounded-lg hover:bg-indigo-700 transition font-semibold">
+                            <i class="fas fa-sign-in-alt mr-2"></i>Login as Student
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Parent Login Form (Hidden by default) -->
+            <div id="parentLogin" class="max-w-md mx-auto hidden">
+                <div class="bg-white rounded-lg shadow-xl p-8">
+                    <div class="text-center mb-6">
+                        <div class="bg-purple-100 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-user-friends text-purple-600 text-3xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-800">Parent Login</h3>
+                        <p class="text-gray-600">Monitor your child's progress</p>
+                    </div>
+                    
+                    <form class="space-y-4">
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Parent ID</label>
+                            <div class="relative">
+                                <input type="text" placeholder="Enter your Parent ID" 
+                                       class="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500">
+                                <i class="fas fa-id-card absolute left-3 top-3 text-gray-400"></i>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Password</label>
+                            <div class="relative">
+                                <input type="password" placeholder="Enter your password" 
+                                       class="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500">
+                                <i class="fas fa-lock absolute left-3 top-3 text-gray-400"></i>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center justify-between">
+                            <label class="flex items-center">
+                                <input type="checkbox" class="mr-2">
+                                <span class="text-gray-600">Remember me</span>
+                            </label>
+                            <a href="#" class="text-purple-600 hover:text-purple-700">Forgot Password?</a>
+                        </div>
+                        
+                        <button type="button" onclick="showDashboard('parent')" 
+                                class="w-full bg-purple-600 text-white py-3 rounded-lg hover:bg-purple-700 transition font-semibold">
+                            <i class="fas fa-sign-in-alt mr-2"></i>Login as Parent
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Staff Login Form (Hidden by default) -->
+            <div id="staffLogin" class="max-w-md mx-auto hidden">
+                <div class="bg-white rounded-lg shadow-xl p-8">
+                    <div class="text-center mb-6">
+                        <div class="bg-green-100 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-chalkboard-teacher text-green-600 text-3xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-800">Staff Login</h3>
+                        <p class="text-gray-600">Access administrative tools</p>
+                    </div>
+                    
+                    <form class="space-y-4">
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Staff ID</label>
+                            <div class="relative">
+                                <input type="text" placeholder="Enter your Staff ID" 
+                                       class="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500">
+                                <i class="fas fa-id-badge absolute left-3 top-3 text-gray-400"></i>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Password</label>
+                            <div class="relative">
+                                <input type="password" placeholder="Enter your password" 
+                                       class="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500">
+                                <i class="fas fa-lock absolute left-3 top-3 text-gray-400"></i>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center justify-between">
+                            <label class="flex items-center">
+                                <input type="checkbox" class="mr-2">
+                                <span class="text-gray-600">Remember me</span>
+                            </label>
+                            <a href="#" class="text-green-600 hover:text-green-700">Forgot Password?</a>
+                        </div>
+                        
+                        <button type="button" onclick="showDashboard('staff')" 
+                                class="w-full bg-green-600 text-white py-3 rounded-lg hover:bg-green-700 transition font-semibold">
+                            <i class="fas fa-sign-in-alt mr-2"></i>Login as Staff
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dashboard Preview (Hidden by default) -->
+    <section id="dashboardSection" class="py-20 bg-gray-50 hidden">
+        <div class="container mx-auto px-4">
+            <div class="mb-8 flex justify-between items-center">
+                <h2 class="text-3xl font-bold text-gray-800">Dashboard</h2>
+                <button onclick="showLoginSection()" class="bg-gray-200 text-gray-700 px-4 py-2 rounded-lg hover:bg-gray-300 transition">
+                    <i class="fas fa-sign-out-alt mr-2"></i>Logout
+                </button>
+            </div>
+
+            <!-- Dashboard Grid -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+                <!-- Attendance Module -->
+                <div class="bg-white rounded-lg shadow-lg p-6 hover:shadow-xl transition cursor-pointer" onclick="showModule('attendance')">
+                    <div class="bg-blue-100 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-calendar-check text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Attendance</h3>
+                    <p class="text-gray-600 text-sm mb-3">View attendance records</p>
+                    <div class="text-center">
+                        <span class="bg-blue-100 text-blue-600 px-3 py-1 rounded-full text-sm">95% Present</span>
+                    </div>
+                </div>
+
+                <!-- Homework Module -->
+                <div class="bg-white rounded-lg shadow-lg p-6 hover:shadow-xl transition cursor-pointer" onclick="showModule('homework')">
+                    <div class="bg-green-100 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-book-open text-green-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Homework</h3>
+                    <p class="text-gray-600 text-sm mb-3">View assignments</p>
+                    <div class="text-center">
+                        <span class="bg-green-100 text-green-600 px-3 py-1 rounded-full text-sm">3 Pending</span>
+                    </div>
+                </div>
+
+                <!-- Results Module -->
+                <div class="bg-white rounded-lg shadow-lg p-6 hover:shadow-xl transition cursor-pointer" onclick="showModule('results')">
+                    <div class="bg-purple-100 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-chart-line text-purple-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Results</h3>
+                    <p class="text-gray-600 text-sm mb-3">View exam results</p>
+                    <div class="text-center">
+                        <span class="bg-purple-100 text-purple-600 px-3 py-1 rounded-full text-sm">92% Average</span>
+                    </div>
+                </div>
+
+                <!-- Fee Payment Module -->
+                <div class="bg-white rounded-lg shadow-lg p-6 hover:shadow-xl transition cursor-pointer" onclick="showModule('fees')">
+                    <div class="bg-orange-100 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-credit-card text-orange-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Fee Payment</h3>
+                    <p class="text-gray-600 text-sm mb-3">Pay school fees</p>
+                    <div class="text-center">
+                        <span class="bg-orange-100 text-orange-600 px-3 py-1 rounded-full text-sm">Due: ₹15,000</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Module Content Areas -->
+            <!-- Attendance Module -->
+            <div id="attendanceModule" class="bg-white rounded-lg shadow-lg p-8 hidden">
+                <h3 class="text-2xl font-bold text-gray-800 mb-6">Attendance Records</h3>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left">
+                        <thead>
+                            <tr class="border-b">
+                                <th class="py-3 px-4 font-semibold text-gray-700">Date</th>
+                                <th class="py-3 px-4 font-semibold text-gray-700">Status</th>
+                                <th class="py-3 px-4 font-semibold text-gray-700">Remarks</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-b">
+                                <td class="py-3 px-4">2024-01-15</td>
+                                <td class="py-3 px-4"><span class="bg-green-100 text-green-600 px-2 py-1 rounded">Present</span></td>
+                                <td class="py-3 px-4">-</td>
+                            </tr>
+                            <tr class="border-b">
+                                <td class="py-3 px-4">2024-01-14</td>
+                                <td class="py-3 px-4"><span class="bg-green-100 text-green-600 px-2 py-1 rounded">Present</span></td>
+                                <td class="py-3 px-4">-</td>
+                            </tr>
+                            <tr class="border-b">
+                                <td class="py-3 px-4">2024-01-13</td>
+                                <td class="py-3 px-4"><span class="bg-red-100 text-red-600 px-2 py-1 rounded">Absent</span></td>
+                                <td class="py-3 px-4">Medical Leave</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="mt-6 grid grid-cols-3 gap-4">
+                    <div class="bg-green-50 p-4 rounded-lg text-center">
+                        <div class="text-2xl font-bold text-green-600">142</div>
+                        <div class="text-gray-600">Days Present</div>
+                    </div>
+                    <div class="bg-red-50 p-4 rounded-lg text-center">
+                        <div class="text-2xl font-bold text-red-600">8</div>
+                        <div class="text-gray-600">Days Absent</div>
+                    </div>
+                    <div class="bg-blue-50 p-4 rounded-lg text-center">
+                        <div class="text-2xl font-bold text-blue-600">95%</div>
+                        <div class="text-gray-600">Attendance %</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Homework Module -->
+            <div id="homeworkModule" class="bg-white rounded-lg shadow-lg p-8 hidden">
+                <h3 class="text-2xl font-bold text-gray-800 mb-6">Homework & Assignments</h3>
+                <div class="space-y-4">
+                    <div class="border rounded-lg p-4">
+                        <div class="flex justify-between items-start mb-2">
+                            <h4 class="font-semibold text-gray-800">Mathematics Assignment</h4>
+                            <span class="bg-red-100 text-red-600 px-2 py-1 rounded text-sm">Due Tomorrow</span>
+                        </div>
+                        <p class="text-gray-600 mb-2">Complete exercises 1-20 from Chapter 5</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm text-gray-500">Posted: 2024-01-10</span>
+                            <button class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 transition">Submit</button>
+                        </div>
+                    </div>
+                    
+                    <div class="border rounded-lg p-4">
+                        <div class="flex justify-between items-start mb-2">
+                            <h4 class="font-semibold text-gray-800">Science Project</h4>
+                            <span class="bg-yellow-100 text-yellow-600 px-2 py-1 rounded text-sm">Due in 3 days</span>
+                        </div>
+                        <p class="text-gray-600 mb-2">Create a model of the solar system</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm text-gray-500">Posted: 2024-01-08</span>
+                            <button class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 transition">Submit</button>
+                        </div>
+                    </div>
+                    
+                    <div class="border rounded-lg p-4">
+                        <div class="flex justify-between items-start mb-2">
+                            <h4 class="font-semibold text-gray-800">English Essay</h4>
+                            <span class="bg-green-100 text-green-600 px-2 py-1 rounded text-sm">Submitted</span>
+                        </div>
+                        <p class="text-gray-600 mb-2">Write an essay on "My Favorite Book"</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm text-gray-500">Submitted: 2024-01-12</span>
+                            <span class="text-green-600">Grade: A+</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Results Module -->
+            <div id="resultsModule" class="bg-white rounded-lg shadow-lg p-8 hidden">
+                <h3 class="text-2xl font-bold text-gray-800 mb-6">Exam Results</h3>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <h4 class="font-semibold text-gray-800 mb-4">Recent Results</h4>
+                        <div class="space-y-3">
+                            <div class="flex justify-between items-center p-3 bg-gray-50 rounded">
+                                <span class="font-medium">Mathematics</span>
+                                <span class="font-bold text-green-600">95%</span>
+                            </div>
+                            <div class="flex justify-between items-center p-3 bg-gray-50 rounded">
+                                <span class="font-medium">Science</span>
+                                <span class="font-bold text-green-600">92%</span>
+                            </div>
+                            <div class="flex justify-between items-center p-3 bg-gray-50 rounded">
+                                <span class="font-medium">English</span>
+                                <span class="font-bold text-green-600">94%</span>
+                            </div>
+                            <div class="flex justify-between items-center p-3 bg-gray-50 rounded">
+                                <span class="font-medium">Social Studies</span>
+                                <span class="font-bold text-green-600">88%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold text-gray-800 mb-4">Performance Chart</h4>
+                        <div class="bg-gray-50 p-4 rounded-lg h-48 flex items-center justify-center">
+                            <div class="text-center">
+                                <i class="fas fa-chart-bar text-4xl text-blue-500 mb-2"></i>
+                                <p class="text-gray-600">Performance Graph</p>
+                                <p class="text-2xl font-bold text-blue-600 mt-2">92.25%</p>
+                                <p class="text-gray-500">Overall Average</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-6 bg-blue-50 p-4 rounded-lg">
+                    <div class="flex justify-between items-center">
+                        <div>
+                            <h5 class="font-semibold text-gray-800">Class Rank</h5>
+                            <p class="text-gray-600">Based on latest examination</p>
+                        </div>
+                        <div class="text-3xl font-bold text-blue-600">5th</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Fee Payment Module -->
+            <div id="feesModule" class="bg-white rounded-lg shadow-lg p-8 hidden">
+                <h3 class="text-2xl font-bold text-gray-800 mb-6">Fee Payment</h3>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <h4 class="font-semibold text-gray-800 mb-4">Current Dues</h4>
+                        <div class="space-y-3">
+                            <div class="flex justify-between items-center p-3 bg-red-50 rounded">
+                                <div>
+                                    <p class="font-medium">Tuition Fee</p>
+                                    <p class="text-sm text-gray-600">January 2024</p>
+                                </div>
+                                <span class="font-bold text-red-600">₹12,000</span>
+                            </div>
+                            <div class="flex justify-between items-center p-3 bg-red-50 rounded">
+                                <div>
+                                    <p class="font-medium">Lab Fee</p>
+                                    <p class="text-sm text-gray-600">Quarterly</p>
+                                </div>
+                                <span class="font-bold text-red-600">₹3,000</span>
+                            </div>
+                        </div>
+                        <div class="mt-4 p-3 bg-gray-50 rounded">
+                            <div class="flex justify-between items-center">
+                                <span class="font-semibold">Total Due:</span>
+                                <span class="text-xl font-bold text-red-600">₹15,000</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold text-gray-800 mb-4">Payment Options</h4>
+                        <div class="space-y-3">
+                            <button class="w-full bg-blue-600 text-white py-3 rounded-lg hover:bg-blue-700 transition">
+                                <i class="fas fa-credit-card mr-2"></i>Pay with Card
+                            </button>
+                            <button class="w-full bg-green-600 text-white py-3 rounded-lg hover:bg-green-700 transition">
+                                <i class="fas fa-university mr-2"></i>Net Banking
+                            </button>
+                            <button class="w-full bg-purple-600 text-white py-3 rounded-lg hover:bg-purple-700 transition">
+                                <i class="fas fa-mobile-alt mr-2"></i>UPI Payment
+                            </button>
+                        </div>
+                        <div class="mt-4 p-3 bg-green-50 rounded">
+                            <p class="text-sm text-green-600">
+                                <i class="fas fa-info-circle mr-2"></i>
+                                Online payment is secure and instant
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">
+                        <i class="fas fa-graduation-cap mr-2"></i>Excellence School
+                    </h3>
+                    <p class="text-gray-400 mb-4">
+                        Empowering minds and shaping futures since 1985
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-facebook text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-linkedin text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-white transition">Home</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-white transition">About Us</a></li>
+                        <li><a href="academics.html" class="text-gray-400 hover:text-white transition">Academics</a></li>
+                        <li><a href="portal.html" class="text-gray-400 hover:text-white transition">Portal</a></li>
+                        <li><a href="events.html" class="text-gray-400 hover:text-white transition">Events</a></li>
+                        <li><a href="index.html#contact" class="text-gray-400 hover:text-white transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Contact Info</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><i class="fas fa-map-marker-alt mr-2"></i>123 Education Street, Academic City</li>
+                        <li><i class="fas fa-phone mr-2"></i>+91 98765 43210</li>
+                        <li><i class="fas fa-envelope mr-2"></i>info@excellenceschool.edu</li>
+                        <li><i class="fas fa-clock mr-2"></i>Mon-Fri: 8:00 AM - 4:00 PM</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Location</h4>
+                    <div class="bg-gray-800 rounded-lg p-4 h-48 flex items-center justify-center">
+                        <div class="text-center">
+                            <i class="fas fa-map-marked-alt text-4xl text-blue-400 mb-2"></i>
+                            <p class="text-gray-400 text-sm">Interactive Map</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 Excellence School. All rights reserved. | Privacy Policy | Terms of Service</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Login Tab Functionality
+        function showLogin(type) {
+            // Hide all login forms
+            document.getElementById('studentLogin').classList.add('hidden');
+            document.getElementById('parentLogin').classList.add('hidden');
+            document.getElementById('staffLogin').classList.add('hidden');
+            
+            // Show selected login form
+            document.getElementById(type + 'Login').classList.remove('hidden');
+            
+            // Update tab styles
+            const tabs = ['studentTab', 'parentTab', 'staffTab'];
+            tabs.forEach(tab => {
+                document.getElementById(tab).classList.remove('bg-indigo-600', 'bg-purple-600', 'bg-green-600', 'text-white');
+                document.getElementById(tab).classList.add('bg-transparent', 'text-gray-600');
+            });
+            
+            // Set active tab style
+            const activeTab = document.getElementById(type + 'Tab');
+            if (type === 'student') {
+                activeTab.classList.add('bg-indigo-600', 'text-white');
+            } else if (type === 'parent') {
+                activeTab.classList.add('bg-purple-600', 'text-white');
+            } else if (type === 'staff') {
+                activeTab.classList.add('bg-green-600', 'text-white');
+            }
+            activeTab.classList.remove('bg-transparent', 'text-gray-600');
+        }
+
+        // Show Dashboard Function
+        function showDashboard(userType) {
+            // Hide login section
+            document.querySelector('section.py-20.bg-white').classList.add('hidden');
+            // Show dashboard section
+            document.getElementById('dashboardSection').classList.remove('hidden');
+            
+            // Update dashboard title based on user type
+            const dashboardTitle = document.querySelector('#dashboardSection h2');
+            if (userType === 'student') {
+                dashboardTitle.textContent = 'Student Dashboard';
+            } else if (userType === 'parent') {
+                dashboardTitle.textContent = 'Parent Dashboard';
+            } else if (userType === 'staff') {
+                dashboardTitle.textContent = 'Staff Dashboard';
+            }
+        }
+
+        // Show Login Section
+        function showLoginSection() {
+            // Show login section
+            document.querySelector('section.py-20.bg-white').classList.remove('hidden');
+            // Hide dashboard section
+            document.getElementById('dashboardSection').classList.add('hidden');
+        }
+
+        // Show Module Function
+        function showModule(moduleName) {
+            // Hide all modules
+            const modules = ['attendanceModule', 'homeworkModule', 'resultsModule', 'feesModule'];
+            modules.forEach(module => {
+                document.getElementById(module).classList.add('hidden');
+            });
+            
+            // Show selected module
+            document.getElementById(moduleName + 'Module').classList.remove('hidden');
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events & News - Excellence School</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation Header -->
+    <header class="fixed top-0 w-full bg-white shadow-md z-50">
+        <nav class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-4">
+                    <div class="text-2xl font-bold text-blue-800">
+                        <i class="fas fa-graduation-cap mr-2"></i>Excellence School
+                    </div>
+                </div>
+                <div class="hidden md:flex space-x-6">
+                    <a href="index.html" class="text-gray-700 hover:text-blue-600 transition">Home</a>
+                    <a href="about.html" class="text-gray-700 hover:text-blue-600 transition">About Us</a>
+                    <a href="academics.html" class="text-gray-700 hover:text-blue-600 transition">Academics</a>
+                    <a href="admissions.html" class="text-gray-700 hover:text-blue-600 transition">Admissions</a>
+                    <a href="student-life.html" class="text-gray-700 hover:text-blue-600 transition">Student Life</a>
+                    <a href="facilities.html" class="text-gray-700 hover:text-blue-600 transition">Facilities</a>
+                    <a href="events.html" class="text-blue-600 font-semibold">Events</a>
+                    <a href="index.html#gallery" class="text-gray-700 hover:text-blue-600 transition">Gallery</a>
+                    <a href="index.html#contact" class="text-gray-700 hover:text-blue-600 transition">Contact</a>
+                </div>
+                <div class="flex space-x-4">
+                    <button class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition">
+                        <i class="fas fa-user-plus mr-2"></i>Apply Now
+                    </button>
+                    <button class="md:hidden text-gray-700">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="bg-gradient-to-r from-orange-600 to-red-600 text-white py-20 mt-16">
+        <div class="container mx-auto px-4">
+            <div class="text-center">
+                <h1 class="text-4xl md:text-5xl font-bold mb-4">Events & News</h1>
+                <p class="text-xl opacity-90">Stay updated with our latest happenings and achievements</p>
+                <div class="mt-8 flex justify-center space-x-4">
+                    <a href="index.html" class="text-orange-200 hover:text-white transition">
+                        <i class="fas fa-home mr-2"></i>Home
+                    </a>
+                    <span class="text-orange-200">/</span>
+                    <span class="text-white">Events & News</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Toggle -->
+    <section class="py-12 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-center mb-8">
+                <div class="bg-gray-100 rounded-lg p-1 inline-flex">
+                    <button id="upcomingBtn" class="px-6 py-2 bg-blue-600 text-white rounded-md font-semibold transition">
+                        Upcoming Events
+                    </button>
+                    <button id="pastBtn" class="px-6 py-2 bg-transparent text-gray-600 rounded-md font-semibold transition">
+                        Past Events
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Upcoming Events -->
+    <section id="upcomingEvents" class="py-12 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Upcoming Events</h2>
+                <p class="text-gray-600 max-w-3xl mx-auto">
+                    Mark your calendars for these exciting upcoming events
+                </p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Annual Day Card -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition transform hover:scale-105 cursor-pointer" onclick="showEventDetail('annual-day')">
+                    <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                         alt="Annual Day" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <span class="bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded">Annual Day</span>
+                            <span class="text-gray-500 text-sm">March 25, 2024</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Annual Day Celebration</h3>
+                        <p class="text-gray-600 mb-4">Join us for our biggest annual celebration featuring student performances, awards, and cultural showcases.</p>
+                        <div class="flex items-center text-blue-600 font-semibold">
+                            <i class="fas fa-clock mr-2"></i>9:00 AM - 4:00 PM
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sports Day Card -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition transform hover:scale-105 cursor-pointer" onclick="showEventDetail('sports-day')">
+                    <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                         alt="Sports Day" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded">Sports</span>
+                            <span class="text-gray-500 text-sm">March 15-17, 2024</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Annual Sports Meet</h3>
+                        <p class="text-gray-600 mb-4">Three days of athletic competitions, track events, and team sports for all students.</p>
+                        <div class="flex items-center text-blue-600 font-semibold">
+                            <i class="fas fa-clock mr-2"></i>9:00 AM - 5:00 PM
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Workshop Card -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition transform hover:scale-105 cursor-pointer" onclick="showEventDetail('workshop')">
+                    <img src="https://images.unsplash.com/photo-1540575467063-6d336e5de7bf?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                         alt="Workshop" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <span class="bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded">Workshop</span>
+                            <span class="text-gray-500 text-sm">April 5, 2024</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Science Innovation Workshop</h3>
+                        <p class="text-gray-600 mb-4">Hands-on workshop focusing on robotics, AI, and emerging technologies for students.</p>
+                        <div class="flex items-center text-blue-600 font-semibold">
+                            <i class="fas fa-clock mr-2"></i>10:00 AM - 2:00 PM
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cultural Fest Card -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition transform hover:scale-105 cursor-pointer" onclick="showEventDetail('cultural-fest')">
+                    <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                         alt="Cultural Fest" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <span class="bg-pink-100 text-pink-800 text-xs px-2 py-1 rounded">Cultural</span>
+                            <span class="text-gray-500 text-sm">April 7-9, 2024</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Spring Cultural Festival</h3>
+                        <p class="text-gray-600 mb-4">Three-day celebration of music, dance, drama, and cultural performances.</p>
+                        <div class="flex items-center text-blue-600 font-semibold">
+                            <i class="fas fa-clock mr-2"></i>9:00 AM - 6:00 PM
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Board Exam Card -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition transform hover:scale-105 cursor-pointer" onclick="showEventDetail('board-exams')">
+                    <img src="https://images.unsplash.com/photo-1434030256774-075a53737e7d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                         alt="Board Exams" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <span class="bg-red-100 text-red-800 text-xs px-2 py-1 rounded">Academic</span>
+                            <span class="text-gray-500 text-sm">March 1-15, 2024</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Board Examinations</h3>
+                        <p class="text-gray-600 mb-4">Important board examinations for Grades 10 and 12 students.</p>
+                        <div class="flex items-center text-blue-600 font-semibold">
+                            <i class="fas fa-clock mr-2"></i>9:00 AM - 1:00 PM
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Parent Teacher Meet Card -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition transform hover:scale-105 cursor-pointer" onclick="showEventDetail('ptm')">
+                    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                         alt="PTM" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <span class="bg-yellow-100 text-yellow-800 text-xs px-2 py-1 rounded">Meeting</span>
+                            <span class="text-gray-500 text-sm">April 20, 2024</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Parent-Teacher Meet</h3>
+                        <p class="text-gray-600 mb-4">Regular meeting to discuss student progress and school developments.</p>
+                        <div class="flex items-center text-blue-600 font-semibold">
+                            <i class="fas fa-clock mr-2"></i>2:00 PM - 5:00 PM
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Past Events (Hidden by default) -->
+    <section id="pastEvents" class="py-12 bg-gray-50 hidden">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Past Events</h2>
+                <p class="text-gray-600 max-w-3xl mx-auto">
+                    Relive the memories from our previous successful events
+                </p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Republic Day -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition transform hover:scale-105">
+                    <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                         alt="Republic Day" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <span class="bg-orange-100 text-orange-800 text-xs px-2 py-1 rounded">National Day</span>
+                            <span class="text-gray-500 text-sm">January 26, 2024</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Republic Day Celebration</h3>
+                        <p class="text-gray-600 mb-4">Grand celebration with flag hoisting, cultural performances, and patriotic activities.</p>
+                        <div class="flex items-center text-green-600 font-semibold">
+                            <i class="fas fa-check-circle mr-2"></i>Completed Successfully
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Science Exhibition -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition transform hover:scale-105">
+                    <img src="https://images.unsplash.com/photo-1532094349884-543bc11b2342?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                         alt="Science Exhibition" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <span class="bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded">Academic</span>
+                            <span class="text-gray-500 text-sm">February 10, 2024</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Science Exhibition 2024</h3>
+                        <p class="text-gray-600 mb-4">Students showcased innovative projects and scientific discoveries.</p>
+                        <div class="flex items-center text-green-600 font-semibold">
+                            <i class="fas fa-check-circle mr-2"></i>Completed Successfully
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Event Detail Modal -->
+    <div id="eventModal" class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden">
+        <div class="flex items-center justify-center min-h-screen p-4">
+            <div class="bg-white rounded-lg max-w-4xl w-full max-h-[90vh] overflow-y-auto">
+                <div class="sticky top-0 bg-white border-b p-4 flex justify-between items-center">
+                    <h3 id="eventTitle" class="text-2xl font-bold text-gray-800"></h3>
+                    <button onclick="closeEventModal()" class="text-gray-500 hover:text-gray-700">
+                        <i class="fas fa-times text-xl"></i>
+                    </button>
+                </div>
+                <div id="eventContent" class="p-6">
+                    <!-- Dynamic content will be loaded here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">
+                        <i class="fas fa-graduation-cap mr-2"></i>Excellence School
+                    </h3>
+                    <p class="text-gray-400 mb-4">
+                        Empowering minds and shaping futures since 1985
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-facebook text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-linkedin text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-white transition">Home</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-white transition">About Us</a></li>
+                        <li><a href="academics.html" class="text-gray-400 hover:text-white transition">Academics</a></li>
+                        <li><a href="events.html" class="text-gray-400 hover:text-white transition">Events</a></li>
+                        <li><a href="index.html#contact" class="text-gray-400 hover:text-white transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Contact Info</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><i class="fas fa-map-marker-alt mr-2"></i>123 Education Street, Academic City</li>
+                        <li><i class="fas fa-phone mr-2"></i>+91 98765 43210</li>
+                        <li><i class="fas fa-envelope mr-2"></i>info@excellenceschool.edu</li>
+                        <li><i class="fas fa-clock mr-2"></i>Mon-Fri: 8:00 AM - 4:00 PM</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Location</h4>
+                    <div class="bg-gray-800 rounded-lg p-4 h-48 flex items-center justify-center">
+                        <div class="text-center">
+                            <i class="fas fa-map-marked-alt text-4xl text-blue-400 mb-2"></i>
+                            <p class="text-gray-400 text-sm">Interactive Map</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 Excellence School. All rights reserved. | Privacy Policy | Terms of Service</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        const eventData = {
+            'annual-day': {
+                title: 'Annual Day Celebration',
+                content: `
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div>
+                            <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                                 alt="Annual Day" class="w-full rounded-lg mb-4">
+                            <h4 class="text-xl font-bold mb-3">Event Highlights</h4>
+                            <ul class="space-y-2 text-gray-600">
+                                <li><i class="fas fa-star text-yellow-500 mr-2"></i>Chief Guest: Education Minister</li>
+                                <li><i class="fas fa-music text-blue-500 mr-2"></i>Student Performances</li>
+                                <li><i class="fas fa-trophy text-orange-500 mr-2"></i>Awards Distribution</li>
+                                <li><i class="fas fa-palette text-purple-500 mr-2"></i>Art Exhibition</li>
+                                <li><i class="fas fa-utensils text-green-500 mr-2"></i>Cultural Food Festival</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold mb-3">Schedule</h4>
+                            <div class="space-y-3">
+                                <div class="flex justify-between bg-gray-50 p-3 rounded">
+                                    <span class="font-semibold">9:00 AM</span>
+                                    <span>Inauguration Ceremony</span>
+                                </div>
+                                <div class="flex justify-between bg-gray-50 p-3 rounded">
+                                    <span class="font-semibold">10:00 AM</span>
+                                    <span>Cultural Performances</span>
+                                </div>
+                                <div class="flex justify-between bg-gray-50 p-3 rounded">
+                                    <span class="font-semibold">12:00 PM</span>
+                                    <span>Lunch Break</span>
+                                </div>
+                                <div class="flex justify-between bg-gray-50 p-3 rounded">
+                                    <span class="font-semibold">2:00 PM</span>
+                                    <span>Awards Ceremony</span>
+                                </div>
+                                <div class="flex justify-between bg-gray-50 p-3 rounded">
+                                    <span class="font-semibold">3:00 PM</span>
+                                    <span>Guest Speeches</span>
+                                </div>
+                                <div class="flex justify-between bg-gray-50 p-3 rounded">
+                                    <span class="font-semibold">4:00 PM</span>
+                                    <span>Valedictory Function</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `
+            },
+            'sports-day': {
+                title: 'Annual Sports Meet',
+                content: `
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div>
+                            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                                 alt="Sports Day" class="w-full rounded-lg mb-4">
+                            <h4 class="text-xl font-bold mb-3">Sports Events</h4>
+                            <ul class="space-y-2 text-gray-600">
+                                <li><i class="fas fa-running text-blue-500 mr-2"></i>Track & Field Events</li>
+                                <li><i class="fas fa-basketball-ball text-orange-500 mr-2"></i>Team Sports</li>
+                                <li><i class="fas fa-medal text-yellow-500 mr-2"></i>Medal Ceremony</li>
+                                <li><i class="fas fa-users text-green-500 mr-2"></i>House Competitions</li>
+                                <li><i class="fas fa-flag text-red-500 mr-2"></i>March Past</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold mb-3">Three-Day Schedule</h4>
+                            <div class="space-y-3">
+                                <div class="bg-blue-50 p-3 rounded">
+                                    <h5 class="font-semibold text-blue-600 mb-2">Day 1 - March 15</h5>
+                                    <ul class="text-sm text-gray-600">
+                                        <li>• Opening Ceremony</li>
+                                        <li>• Track Events</li>
+                                        <li>• Field Events</li>
+                                    </ul>
+                                </div>
+                                <div class="bg-green-50 p-3 rounded">
+                                    <h5 class="font-semibold text-green-600 mb-2">Day 2 - March 16</h5>
+                                    <ul class="text-sm text-gray-600">
+                                        <li>• Team Sports</li>
+                                        <li>• Swimming Events</li>
+                                        <li>• Cultural Activities</li>
+                                    </ul>
+                                </div>
+                                <div class="bg-orange-50 p-3 rounded">
+                                    <h5 class="font-semibold text-orange-600 mb-2">Day 3 - March 17</h5>
+                                    <ul class="text-sm text-gray-600">
+                                        <li>• Finals</li>
+                                        <li>• Prize Distribution</li>
+                                        <li>• Closing Ceremony</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `
+            },
+            'workshop': {
+                title: 'Science Innovation Workshop',
+                content: `
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div>
+                            <img src="https://images.unsplash.com/photo-1540575467063-6d336e5de7bf?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                                 alt="Workshop" class="w-full rounded-lg mb-4">
+                            <h4 class="text-xl font-bold mb-3">Workshop Topics</h4>
+                            <ul class="space-y-2 text-gray-600">
+                                <li><i class="fas fa-robot text-purple-500 mr-2"></i>Artificial Intelligence</li>
+                                <li><i class="fas fa-microchip text-blue-500 mr-2"></i>Robotics</li>
+                                <li><i class="fas fa-vr-cardboard text-green-500 mr-2"></i>Virtual Reality</li>
+                                <li><i class="fas fa-dna text-red-500 mr-2"></i>Biotechnology</li>
+                                <li><i class="fas fa-rocket text-orange-500 mr-2"></i>Space Technology</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold mb-3">Workshop Details</h4>
+                            <div class="space-y-3">
+                                <div class="bg-purple-50 p-3 rounded">
+                                    <h5 class="font-semibold text-purple-600 mb-2">Hands-on Sessions</h5>
+                                    <p class="text-gray-600">Interactive sessions with experts from tech industry</p>
+                                </div>
+                                <div class="bg-blue-50 p-3 rounded">
+                                    <h5 class="font-semibold text-blue-600 mb-2">Project Building</h5>
+                                    <p class="text-gray-600">Students work in teams to create innovative projects</p>
+                                </div>
+                                <div class="bg-green-50 p-3 rounded">
+                                    <h5 class="font-semibold text-green-600 mb-2">Competition</h5>
+                                    <p class="text-gray-600">Best projects will be awarded and showcased</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `
+            }
+        };
+
+        // Toggle between upcoming and past events
+        document.getElementById('upcomingBtn').addEventListener('click', function() {
+            showUpcomingEvents();
+        });
+
+        document.getElementById('pastBtn').addEventListener('click', function() {
+            showPastEvents();
+        });
+
+        function showUpcomingEvents() {
+            document.getElementById('upcomingEvents').classList.remove('hidden');
+            document.getElementById('pastEvents').classList.add('hidden');
+            document.getElementById('upcomingBtn').classList.add('bg-blue-600', 'text-white');
+            document.getElementById('upcomingBtn').classList.remove('bg-transparent', 'text-gray-600');
+            document.getElementById('pastBtn').classList.remove('bg-blue-600', 'text-white');
+            document.getElementById('pastBtn').classList.add('bg-transparent', 'text-gray-600');
+        }
+
+        function showPastEvents() {
+            document.getElementById('upcomingEvents').classList.add('hidden');
+            document.getElementById('pastEvents').classList.remove('hidden');
+            document.getElementById('pastBtn').classList.add('bg-blue-600', 'text-white');
+            document.getElementById('pastBtn').classList.remove('bg-transparent', 'text-gray-600');
+            document.getElementById('upcomingBtn').classList.remove('bg-blue-600', 'text-white');
+            document.getElementById('upcomingBtn').classList.add('bg-transparent', 'text-gray-600');
+        }
+
+        function showEventDetail(eventId) {
+            const event = eventData[eventId];
+            if (event) {
+                document.getElementById('eventTitle').textContent = event.title;
+                document.getElementById('eventContent').innerHTML = event.content;
+                document.getElementById('eventModal').classList.remove('hidden');
+            }
+        }
+
+        function closeEventModal() {
+            document.getElementById('eventModal').classList.add('hidden');
+        }
+
+        // Close modal when clicking outside
+        document.getElementById('eventModal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeEventModal();
+            }
+        });
+    </script>
+</body>
+</html>

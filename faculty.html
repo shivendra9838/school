@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty & Staff - Excellence School</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation Header -->
+    <header class="fixed top-0 w-full bg-white shadow-md z-50">
+        <nav class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-4">
+                    <div class="text-2xl font-bold text-blue-800">
+                        <i class="fas fa-graduation-cap mr-2"></i>Excellence School
+                    </div>
+                </div>
+                <div class="hidden md:flex space-x-6">
+                    <a href="index.html" class="text-gray-700 hover:text-blue-600 transition">Home</a>
+                    <a href="about.html" class="text-gray-700 hover:text-blue-600 transition">About Us</a>
+                    <a href="academics.html" class="text-gray-700 hover:text-blue-600 transition">Academics</a>
+                    <a href="admissions.html" class="text-gray-700 hover:text-blue-600 transition">Admissions</a>
+                    <a href="student-life.html" class="text-gray-700 hover:text-blue-600 transition">Student Life</a>
+                    <a href="facilities.html" class="text-gray-700 hover:text-blue-600 transition">Facilities</a>
+                    <a href="events.html" class="text-gray-700 hover:text-blue-600 transition">Events</a>
+                    <a href="faculty.html" class="text-blue-600 font-semibold">Faculty & Staff</a>
+                    <a href="achievements.html" class="text-gray-700 hover:text-blue-600 transition">Achievements</a>
+                    <a href="gallery.html" class="text-gray-700 hover:text-blue-600 transition">Gallery</a>
+                    <a href="index.html#contact" class="text-gray-700 hover:text-blue-600 transition">Contact</a>
+                </div>
+                <div class="flex space-x-4">
+                    <button class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition">
+                        <i class="fas fa-user-plus mr-2"></i>Apply Now
+                    </button>
+                    <button class="md:hidden text-gray-700">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="bg-gradient-to-r from-teal-600 to-cyan-600 text-white py-20 mt-16">
+        <div class="container mx-auto px-4">
+            <div class="text-center">
+                <h1 class="text-4xl md:text-5xl font-bold mb-4">Faculty & Staff</h1>
+                <p class="text-xl opacity-90">Meet our dedicated team of educators and professionals</p>
+                <div class="mt-8 flex justify-center space-x-4">
+                    <a href="index.html" class="text-teal-200 hover:text-white transition">
+                        <i class="fas fa-home mr-2"></i>Home
+                    </a>
+                    <span class="text-teal-200">/</span>
+                    <span class="text-white">Faculty & Staff</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search and Filter Section -->
+    <section class="py-12 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <div class="bg-gray-50 rounded-lg p-6 shadow-md">
+                    <div class="grid md:grid-cols-3 gap-4">
+                        <div class="relative">
+                            <input type="text" id="searchInput" placeholder="Search by name..." 
+                                   class="w-full pl-10 pr-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-500">
+                            <i class="fas fa-search absolute left-3 top-3 text-gray-400"></i>
+                        </div>
+                        <select id="departmentFilter" class="px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-500">
+                            <option value="">All Departments</option>
+                            <option value="science">Science</option>
+                            <option value="mathematics">Mathematics</option>
+                            <option value="english">English</option>
+                            <option value="social">Social Studies</option>
+                            <option value="computer">Computer Science</option>
+                            <option value="arts">Arts & Music</option>
+                            <option value="sports">Physical Education</option>
+                            <option value="admin">Administration</option>
+                        </select>
+                        <select id="experienceFilter" class="px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-500">
+                            <option value="">All Experience Levels</option>
+                            <option value="0-5">0-5 Years</option>
+                            <option value="6-10">6-10 Years</option>
+                            <option value="11-15">11-15 Years</option>
+                            <option value="15+">15+ Years</option>
+                        </select>
+                    </div>
+                    <div class="mt-4 text-center">
+                        <button onclick="resetFilters()" class="bg-gray-200 text-gray-700 px-4 py-2 rounded-lg hover:bg-gray-300 transition">
+                            <i class="fas fa-redo mr-2"></i>Reset Filters
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Faculty Directory -->
+    <section class="py-12 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Our Faculty</h2>
+                <p class="text-gray-600 max-w-3xl mx-auto">
+                    Highly qualified and experienced educators dedicated to student success
+                </p>
+            </div>
+            
+            <div id="facultyGrid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Faculty Profile Cards -->
+                <div class="faculty-card bg-white rounded-lg shadow-lg p-6 hover:shadow-xl transition" data-department="science" data-experience="15+">
+                    <div class="flex items-center mb-4">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" 
+                             alt="Dr. Sarah Johnson" class="w-20 h-20 rounded-full object-cover mr-4">
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-800">Dr. Sarah Johnson</h3>
+                            <p class="text-teal-600 font-semibold">Principal</p>
+                            <p class="text-gray-600 text-sm">Science Department</p>
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-start">
+                            <i class="fas fa-graduation-cap text-teal-500 mr-3 mt-1"></i>
+                            <div>
+                                <p class="text-sm font-semibold text-gray-700">Qualifications</p>
+                                <p class="text-sm text-gray-600">Ph.D. in Physics, M.Sc. Chemistry</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-briefcase text-teal-500 mr-3 mt-1"></i>
+                            <div>
+                                <p class="text-sm font-semibold text-gray-700">Experience</p>
+                                <p class="text-sm text-gray-600">20+ Years in Education</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-book text-teal-500 mr-3 mt-1"></i>
+                            <div>
+                                <p class="text-sm font-semibold text-gray-700">Subjects Taught</p>
+                                <p class="text-sm text-gray-600">Physics, Chemistry, Research Methodology</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-envelope text-teal-500 mr-3 mt-1"></i>
+                            <p class="text-sm text-gray-600">sarah.johnson@excellenceschool.edu</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faculty-card bg-white rounded-lg shadow-lg p-6 hover:shadow-xl transition" data-department="mathematics" data-experience="11-15">
+                    <div class="flex items-center mb-4">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" 
+                             alt="Prof. Michael Chen" class="w-20 h-20 rounded-full object-cover mr-4">
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-800">Prof. Michael Chen</h3>
+                            <p class="text-teal-600 font-semibold">Vice Principal</p>
+                            <p class="text-gray-600 text-sm">Mathematics Department</p>
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-start">
+                            <i class="fas fa-graduation-cap text-teal-500 mr-3 mt-1"></i>
+                            <div>
+                                <p class="text-sm font-semibold text-gray-700">Qualifications</p>
+                                <p class="text-sm text-gray-600">M.Phil. Mathematics, B.Ed.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-briefcase text-teal-500 mr-3 mt-1"></i>
+                            <div>
+                                <p class="text-sm font-semibold text-gray-700">Experience</p>
+                                <p class="text-sm text-gray-600">15 Years Teaching Experience</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-book text-teal-500 mr-3 mt-1"></i>
+                            <div>
+                                <p class="text-sm font-semibold text-gray-700">Subjects Taught</p>
+                                <p class="text-sm text-gray-600">Advanced Mathematics, Statistics, Calculus</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-envelope text-teal-500 mr-3 mt-1"></i>
+                            <p class="text-sm text-gray-600">michael.chen@excellenceschool.edu</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faculty-card bg-white rounded-lg shadow-lg p-6 hover:shadow-xl transition" data-department="english" data-experience="6-10">
+                    <div class="flex items-center mb-4">
+                        <img src="https://images.unsplash.com/photo-1494790108755-2616b332c1de?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" 
+                             alt="Ms. Emily Rodriguez" class="w-20 h-20 rounded-full object-cover mr-4">
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-800">Ms. Emily Rodriguez</h3>
+                            <p class="text-teal-600 font-semibold">Head of Department</p>
+                            <p class="text-gray-600 text-sm">English Department</p>
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-start">
+                            <i class="fas fa-graduation-cap text-teal-500 mr-3 mt-1"></i>
+                            <div>
+                                <p class="text-sm font-semibold text-gray-700">Qualifications</p>
+                                <p class="text-sm text-gray-600">M.A. English Literature, CELTA Certified</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-briefcase text-teal-500 mr-3 mt-1"></i>
+                            <div>
+                                <p class="text-sm font-semibold text-gray-700">Experience</p>
+                                <p class="text-sm text-gray-600">8 Years Teaching Experience</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-book text-teal-500 mr-3 mt-1"></i>
+                            <div>
+                                <p class="text-sm font-semibold text-gray-700">Subjects Taught</p>
+                                <p class="text-sm text-gray-600">English Literature, Creative Writing, Communication</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-envelope text-teal-500 mr-3 mt-1"></i>
+                            <p class="text-sm text-gray-600">emily.rodriguez@excellenceschool.edu</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faculty-card bg-white rounded-lg shadow-lg p-6 hover:shadow-xl transition" data-department="science" data-experience="6-10">
+                    <div class="flex items-center mb-4">
+                        <img src="https://images.unsplash.com/photo-1507591064344-4c6ce005b128?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" 
+                             alt="Dr. James Wilson" class="w-20 h-20 rounded-full object-cover mr-4">
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-800">Dr. James Wilson</h3>
+                            <p class="text-teal-600 font-semibold">Senior Teacher</p>
+                            <p class="text-gray-600 text-sm">Science Department</p>
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-start">
+                            <i class="fas fa-graduation-cap text-teal-500 mr-3 mt-1"></i>
+                            <div>
+                                <p class="text-sm font-semibold text-gray-700">Qualifications</p>
+                                <p class="text-sm text-gray-600">Ph.D. Biology, M.Sc. Environmental Science</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-briefcase text-teal-500 mr-3 mt-1"></i>
+                            <div>
+                                <p class="text-sm font-semibold text-gray-700">Experience</p>
+                                <p class="text-sm text-gray-600">10 Years Teaching Experience</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-book text-teal-500 mr-3 mt-1"></i>
+                            <div>
+                                <p class="text-sm font-semibold text-gray-700">Subjects Taught</p>
+                                <p class="text-sm text-gray-600">Biology, Environmental Science, Biotechnology</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-envelope text-teal-500 mr-3 mt-1"></i>
+                            <p class="text-sm text-gray-600">james.wilson@excellenceschool.edu</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faculty-card bg-white rounded-lg shadow-lg p-6 hover:shadow-xl transition" data-department="computer" data-experience="6-10">
+                    <div class="flex items-center mb-4">
+                        <img src="https://images.unsplash.com/photo-1519388059450-4e0a76e0aa32?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" 
+                             alt="Mr. Alex Kumar" class="w-20 h-20 rounded-full object-cover mr-4">
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-800">Mr. Alex Kumar</h3>
+                            <p class="text-teal-600 font-semibold">IT Coordinator</p>
+                            <p class="text-gray-600 text-sm">Computer Science Department</p>
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-start">
+                            <i class="fas fa-graduation-cap text-teal-500 mr-3 mt-1"></i>
+                            <div>
+                                <p class="text-sm font-semibold text-gray-700">Qualifications</p>
+                                <p class="text-sm text-gray-600">M.Tech Computer Science, Microsoft Certified</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-briefcase text-teal-500 mr-3 mt-1"></i>
+                            <div>
+                                <p class="text-sm font-semibold text-gray-700">Experience</p>
+                                <p class="text-sm text-gray-600">9 Years Teaching Experience</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-book text-teal-500 mr-3 mt-1"></i>
+                            <div>
+                                <p class="text-sm font-semibold text-gray-700">Subjects Taught</p>
+                                <p class="text-sm text-gray-600">Computer Science, Programming, Web Development</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-envelope text-teal-500 mr-3 mt-1"></i>
+                            <p class="text-sm text-gray-600">alex.kumar@excellenceschool.edu</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faculty-card bg-white rounded-lg shadow-lg p-6 hover:shadow-xl transition" data-department="social" data-experience="11-15">
+                    <div class="flex items-center mb-4">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" 
+                             alt="Ms. Priya Sharma" class="w-20 h-20 rounded-full object-cover mr-4">
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-800">Ms. Priya Sharma</h3>
+                            <p class="text-teal-600 font-semibold">Senior Teacher</p>
+                            <p class="text-gray-600 text-sm">Social Studies Department</p>
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-start">
+                            <i class="fas fa-graduation-cap text-teal-500 mr-3 mt-1"></i>
+                            <div>
+                                <p class="text-sm font-semibold text-gray-700">Qualifications</p>
+                                <p class="text-sm text-gray-600">M.A. History, M.A. Political Science</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-briefcase text-teal-500 mr-3 mt-1"></i>
+                            <div>
+                                <p class="text-sm font-semibold text-gray-700">Experience</p>
+                                <p class="text-sm text-gray-600">12 Years Teaching Experience</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-book text-teal-500 mr-3 mt-1"></i>
+                            <div>
+                                <p class="text-sm font-semibold text-gray-700">Subjects Taught</p>
+                                <p class="text-sm text-gray-600">History, Geography, Civics, Economics</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-envelope text-teal-500 mr-3 mt-1"></i>
+                            <p class="text-sm text-gray-600">priya.sharma@excellenceschool.edu</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faculty-card bg-white rounded-lg shadow-lg p-6 hover:shadow-xl transition" data-department="arts" data-experience="6-10">
+                    <div class="flex items-center mb-4">
+                        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" 
+                             alt="Ms. Sophia Martinez" class="w-20 h-20 rounded-full object-cover mr-4">
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-800">Ms. Sophia Martinez</h3>
+                            <p class="text-teal-600 font-semibold">Arts Coordinator</p>
+                            <p class="text-gray-600 text-sm">Arts & Music Department</p>
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-start">
+                            <i class="fas fa-graduation-cap text-teal-500 mr-3 mt-1"></i>
+                            <div>
+                                <p class="text-sm font-semibold text-gray-700">Qualifications</p>
+                                <p class="text-sm text-gray-600">BFA Fine Arts, Diploma in Music</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-briefcase text-teal-500 mr-3 mt-1"></i>
+                            <div>
+                                <p class="text-sm font-semibold text-gray-700">Experience</p>
+                                <p class="text-sm text-gray-600">7 Years Teaching Experience</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-book text-teal-500 mr-3 mt-1"></i>
+                            <div>
+                                <p class="text-sm font-semibold text-gray-700">Subjects Taught</p>
+                                <p class="text-sm text-gray-600">Fine Arts, Music, Drama, Cultural Activities</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-envelope text-teal-500 mr-3 mt-1"></i>
+                            <p class="text-sm text-gray-600">sophia.martinez@excellenceschool.edu</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faculty-card bg-white rounded-lg shadow-lg p-6 hover:shadow-xl transition" data-department="sports" data-experience="11-15">
+                    <div class="flex items-center mb-4">
+                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" 
+                             alt="Mr. David Thompson" class="w-20 h-20 rounded-full object-cover mr-4">
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-800">Mr. David Thompson</h3>
+                            <p class="teal-600 font-semibold">Sports Director</p>
+                            <p class="text-gray-600 text-sm">Physical Education Department</p>
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-start">
+                            <i class="fas fa-graduation-cap text-teal-500 mr-3 mt-1"></i>
+                            <div>
+                                <p class="text-sm font-semibold text-gray-700">Qualifications</p>
+                                <p class="text-sm text-gray-600">M.P.Ed., Certified Sports Coach</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-briefcase text-teal-500 mr-3 mt-1"></i>
+                            <div>
+                                <p class="text-sm font-semibold text-gray-700">Experience</p>
+                                <p class="text-sm text-gray-600">13 Years Coaching Experience</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-book text-teal-500 mr-3 mt-1"></i>
+                            <div>
+                                <p class="text-sm font-semibold text-gray-700">Subjects Taught</p>
+                                <p class="text-sm text-gray-600">Physical Education, Sports Training, Fitness</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-envelope text-teal-500 mr-3 mt-1"></i>
+                            <p class="text-sm text-gray-600">david.thompson@excellenceschool.edu</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faculty-card bg-white rounded-lg shadow-lg p-6 hover:shadow-xl transition" data-department="admin" data-experience="15+">
+                    <div class="flex items-center mb-4">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" 
+                             alt="Ms. Linda Anderson" class="w-20 h-20 rounded-full object-cover mr-4">
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-800">Ms. Linda Anderson</h3>
+                            <p class="teal-600 font-semibold">Administrative Head</p>
+                            <p class="text-gray-600 text-sm">Administration</p>
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-start">
+                            <i class="fas fa-graduation-cap text-teal-500 mr-3 mt-1"></i>
+                            <div>
+                                <p class="text-sm font-semibold text-gray-700">Qualifications</p>
+                                <p class="text-sm text-gray-600">MBA, Certified School Administrator</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-briefcase text-teal-500 mr-3 mt-1"></i>
+                            <div>
+                                <p class="text-sm font-semibold text-gray-700">Experience</p>
+                                <p class="text-sm text-gray-600">18 Years Administrative Experience</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-book text-teal-500 mr-3 mt-1"></i>
+                            <div>
+                                <p class="text-sm font-semibold text-gray-700">Responsibilities</p>
+                                <p class="text-sm text-gray-600">School Management, Admissions, Operations</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-envelope text-teal-500 mr-3 mt-1"></i>
+                            <p class="text-sm text-gray-600">linda.anderson@excellenceschool.edu</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- No Results Message -->
+            <div id="noResults" class="hidden text-center py-12">
+                <i class="fas fa-search text-6xl text-gray-300 mb-4"></i>
+                <p class="text-xl text-gray-600">No faculty members found matching your criteria.</p>
+                <p class="text-gray-500 mt-2">Try adjusting your filters or search terms.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">
+                        <i class="fas fa-graduation-cap mr-2"></i>Excellence School
+                    </h3>
+                    <p class="text-gray-400 mb-4">
+                        Empowering minds and shaping futures since 1985
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-facebook text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-linkedin text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-white transition">Home</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-white transition">About Us</a></li>
+                        <li><a href="academics.html" class="text-gray-400 hover:text-white transition">Academics</a></li>
+                        <li><a href="faculty.html" class="text-gray-400 hover:text-white transition">Faculty & Staff</a></li>
+                        <li><a href="events.html" class="text-gray-400 hover:text-white transition">Events</a></li>
+                        <li><a href="index.html#contact" class="text-gray-400 hover:text-white transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Contact Info</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><i class="fas fa-map-marker-alt mr-2"></i>123 Education Street, Academic City</li>
+                        <li><i class="fas fa-phone mr-2"></i>+91 98765 43210</li>
+                        <li><i class="fas fa-envelope mr-2"></i>info@excellenceschool.edu</li>
+                        <li><i class="fas fa-clock mr-2"></i>Mon-Fri: 8:00 AM - 4:00 PM</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Location</h4>
+                    <div class="bg-gray-800 rounded-lg p-4 h-48 flex items-center justify-center">
+                        <div class="text-center">
+                            <i class="fas fa-map-marked-alt text-4xl text-blue-400 mb-2"></i>
+                            <p class="text-gray-400 text-sm">Interactive Map</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 Excellence School. All rights reserved. | Privacy Policy | Terms of Service</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Search and Filter Functionality
+        document.getElementById('searchInput').addEventListener('input', filterFaculty);
+        document.getElementById('departmentFilter').addEventListener('change', filterFaculty);
+        document.getElementById('experienceFilter').addEventListener('change', filterFaculty);
+
+        function filterFaculty() {
+            const searchTerm = document.getElementById('searchInput').value.toLowerCase();
+            const departmentFilter = document.getElementById('departmentFilter').value;
+            const experienceFilter = document.getElementById('experienceFilter').value;
+            const facultyCards = document.querySelectorAll('.faculty-card');
+            let visibleCount = 0;
+
+            facultyCards.forEach(card => {
+                const name = card.querySelector('h3').textContent.toLowerCase();
+                const department = card.dataset.department;
+                const experience = card.dataset.experience;
+                const subjects = card.querySelector('.fa-book').parentElement.querySelector('p:last-child').textContent.toLowerCase();
+
+                const matchesSearch = name.includes(searchTerm) || subjects.includes(searchTerm);
+                const matchesDepartment = !departmentFilter || department === departmentFilter;
+                const matchesExperience = !experienceFilter || experience === experienceFilter;
+
+                if (matchesSearch && matchesDepartment && matchesExperience) {
+                    card.style.display = 'block';
+                    visibleCount++;
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+
+            // Show/hide no results message
+            const noResults = document.getElementById('noResults');
+            if (visibleCount === 0) {
+                noResults.classList.remove('hidden');
+            } else {
+                noResults.classList.add('hidden');
+            }
+        }
+
+        function resetFilters() {
+            document.getElementById('searchInput').value = '';
+            document.getElementById('departmentFilter').value = '';
+            document.getElementById('experienceFilter').value = '';
+            filterFaculty();
+        }
+    </script>
+</body>
+</html>

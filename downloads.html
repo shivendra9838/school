@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Downloads - Excellence School</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation Header -->
+    <header class="fixed top-0 w-full bg-white shadow-md z-50">
+        <nav class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-4">
+                    <div class="text-2xl font-bold text-blue-800">
+                        <i class="fas fa-graduation-cap mr-2"></i>Excellence School
+                    </div>
+                </div>
+                <div class="hidden md:flex space-x-6">
+                    <a href="index.html" class="text-gray-700 hover:text-blue-600 transition">Home</a>
+                    <a href="about.html" class="text-gray-700 hover:text-blue-600 transition">About Us</a>
+                    <a href="academics.html" class="text-gray-700 hover:text-blue-600 transition">Academics</a>
+                    <a href="admissions.html" class="text-gray-700 hover:text-blue-600 transition">Admissions</a>
+                    <a href="student-life.html" class="text-gray-700 hover:text-blue-600 transition">Student Life</a>
+                    <a href="facilities.html" class="text-gray-700 hover:text-blue-600 transition">Facilities</a>
+                    <a href="events.html" class="text-gray-700 hover:text-blue-600 transition">Events</a>
+                    <a href="faculty.html" class="text-gray-700 hover:text-blue-600 transition">Faculty & Staff</a>
+                    <a href="achievements.html" class="text-gray-700 hover:text-blue-600 transition">Achievements</a>
+                    <a href="gallery.html" class="text-gray-700 hover:text-blue-600 transition">Gallery</a>
+                    <a href="portal.html" class="text-gray-700 hover:text-blue-600 transition">Portal</a>
+                    <a href="downloads.html" class="text-blue-600 font-semibold">Downloads</a>
+                    <a href="index.html#contact" class="text-gray-700 hover:text-blue-600 transition">Contact</a>
+                </div>
+                <div class="flex space-x-4">
+                    <button class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition">
+                        <i class="fas fa-user-plus mr-2"></i>Apply Now
+                    </button>
+                    <button class="md:hidden text-gray-700">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="bg-gradient-to-r from-green-600 to-teal-600 text-white py-20 mt-16">
+        <div class="container mx-auto px-4">
+            <div class="text-center">
+                <h1 class="text-4xl md:text-5xl font-bold mb-4">Downloads</h1>
+                <p class="text-xl opacity-90">Access important documents and forms</p>
+                <div class="mt-8 flex justify-center space-x-4">
+                    <a href="index.html" class="text-green-200 hover:text-white transition">
+                        <i class="fas fa-home mr-2"></i>Home
+                    </a>
+                    <span class="text-green-200">/</span>
+                    <span class="text-white">Downloads</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Downloads Categories -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Document Categories</h2>
+                <p class="text-gray-600 max-w-3xl mx-auto">
+                    Download important forms, syllabus, and school documents
+                </p>
+            </div>
+
+            <!-- Category Tabs -->
+            <div class="flex justify-center mb-8">
+                <div class="bg-gray-100 rounded-lg p-1 inline-flex flex-wrap">
+                    <button onclick="showCategory('admission')" id="admissionTab" class="px-6 py-2 bg-green-600 text-white rounded-md font-semibold transition">
+                        <i class="fas fa-file-contract mr-2"></i>Admission Forms
+                    </button>
+                    <button onclick="showCategory('syllabus')" id="syllabusTab" class="px-6 py-2 bg-transparent text-gray-600 rounded-md font-semibold transition">
+                        <i class="fas fa-book mr-2"></i>Syllabus
+                    </button>
+                    <button onclick="showCategory('homework')" id="homeworkTab" class="px-6 py-2 bg-transparent text-gray-600 rounded-md font-semibold transition">
+                        <i class="fas fa-home mr-2"></i>Holiday Homework
+                    </button>
+                    <button onclick="showCategory('circulars')" id="circularsTab" class="px-6 py-2 bg-transparent text-gray-600 rounded-md font-semibold transition">
+                        <i class="fas fa-bullhorn mr-2"></i>Circulars
+                    </button>
+                    <button onclick="showCategory('tc')" id="tcTab" class="px-6 py-2 bg-transparent text-gray-600 rounded-md font-semibold transition">
+                        <i class="fas fa-certificate mr-2"></i>TC Forms
+                    </button>
+                </div>
+            </div>
+
+            <!-- Admission Forms -->
+            <div id="admissionContent" class="max-w-4xl mx-auto">
+                <div class="bg-white rounded-lg shadow-lg p-8">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-6">
+                        <i class="fas fa-file-contract text-green-600 mr-3"></i>Admission Forms
+                    </h3>
+                    <div class="space-y-4">
+                        <div class="border rounded-lg p-4 hover:bg-gray-50 transition cursor-pointer">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center">
+                                    <div class="bg-red-100 rounded-lg p-3 mr-4">
+                                        <i class="fas fa-file-pdf text-red-600 text-2xl"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-semibold text-gray-800">New Admission Form 2024-25</h4>
+                                        <p class="text-gray-600 text-sm">Application form for new students</p>
+                                        <div class="flex items-center mt-2 text-sm text-gray-500">
+                                            <i class="fas fa-calendar mr-2"></i>
+                                            <span>Updated: Jan 15, 2024</span>
+                                            <i class="fas fa-file mr-2 ml-4"></i>
+                                            <span>PDF • 2.5 MB</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <button class="bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition">
+                                    <i class="fas fa-download mr-2"></i>Download
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="border rounded-lg p-4 hover:bg-gray-50 transition cursor-pointer">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center">
+                                    <div class="bg-red-100 rounded-lg p-3 mr-4">
+                                        <i class="fas fa-file-pdf text-red-600 text-2xl"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-semibold text-gray-800">Nursery Admission Form</h4>
+                                        <p class="text-gray-600 text-sm">Special form for nursery class admission</p>
+                                        <div class="flex items-center mt-2 text-sm text-gray-500">
+                                            <i class="fas fa-calendar mr-2"></i>
+                                            <span>Updated: Jan 10, 2024</span>
+                                            <i class="fas fa-file mr-2 ml-4"></i>
+                                            <span>PDF • 1.8 MB</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <button class="bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition">
+                                    <i class="fas fa-download mr-2"></i>Download
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="border rounded-lg p-4 hover:bg-gray-50 transition cursor-pointer">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center">
+                                    <div class="bg-blue-100 rounded-lg p-3 mr-4">
+                                        <i class="fas fa-file-word text-blue-600 text-2xl"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-semibold text-gray-800">Transfer Certificate Request</h4>
+                                        <p class="text-gray-600 text-sm">Form for requesting transfer certificate</p>
+                                        <div class="flex items-center mt-2 text-sm text-gray-500">
+                                            <i class="fas fa-calendar mr-2"></i>
+                                            <span>Updated: Dec 20, 2023</span>
+                                            <i class="fas fa-file mr-2 ml-4"></i>
+                                            <span>DOC • 850 KB</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <button class="bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition">
+                                    <i class="fas fa-download mr-2"></i>Download
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="border rounded-lg p-4 hover:bg-gray-50 transition cursor-pointer">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center">
+                                    <div class="bg-green-100 rounded-lg p-3 mr-4">
+                                        <i class="fas fa-file-excel text-green-600 text-2xl"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-semibold text-gray-800">Fee Structure 2024-25</h4>
+                                        <p class="text-gray-600 text-sm">Detailed fee structure for all classes</p>
+                                        <div class="flex items-center mt-2 text-sm text-gray-500">
+                                            <i class="fas fa-calendar mr-2"></i>
+                                            <span>Updated: Jan 5, 2024</span>
+                                            <i class="fas fa-file mr-2 ml-4"></i>
+                                            <span>XLS • 1.2 MB</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <button class="bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition">
+                                    <i class="fas fa-download mr-2"></i>Download
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Syllabus (Hidden by default) -->
+            <div id="syllabusContent" class="max-w-4xl mx-auto hidden">
+                <div class="bg-white rounded-lg shadow-lg p-8">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-6">
+                        <i class="fas fa-book text-blue-600 mr-3"></i>Syllabus
+                    </h3>
+                    <div class="space-y-4">
+                        <div class="border rounded-lg p-4 hover:bg-gray-50 transition cursor-pointer">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center">
+                                    <div class="bg-red-100 rounded-lg p-3 mr-4">
+                                        <i class="fas fa-file-pdf text-red-600 text-2xl"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-semibold text-gray-800">Class 10th Syllabus 2024</h4>
+                                        <p class="text-gray-600 text-sm">Complete syllabus for Class 10 - All Subjects</p>
+                                        <div class="flex items-center mt-2 text-sm text-gray-500">
+                                            <i class="fas fa-calendar mr-2"></i>
+                                            <span>Updated: Jan 12, 2024</span>
+                                            <i class="fas fa-file mr-2 ml-4"></i>
+                                            <span>PDF • 4.2 MB</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <button class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition">
+                                    <i class="fas fa-download mr-2"></i>Download
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="border rounded-lg p-4 hover:bg-gray-50 transition cursor-pointer">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center">
+                                    <div class="bg-red-100 rounded-lg p-3 mr-4">
+                                        <i class="fas fa-file-pdf text-red-600 text-2xl"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-semibold text-gray-800">Class 12th Syllabus 2024</h4>
+                                        <p class="text-gray-600 text-sm">Complete syllabus for Class 12 - Science Stream</p>
+                                        <div class="flex items-center mt-2 text-sm text-gray-500">
+                                            <i class="fas fa-calendar mr-2"></i>
+                                            <span>Updated: Jan 10, 2024</span>
+                                            <i class="fas fa-file mr-2 ml-4"></i>
+                                            <span>PDF • 5.1 MB</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <button class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition">
+                                    <i class="fas fa-download mr-2"></i>Download
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="border rounded-lg p-4 hover:bg-gray-50 transition cursor-pointer">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center">
+                                    <div class="bg-red-100 rounded-lg p-3 mr-4">
+                                        <i class="fas fa-file-pdf text-red-600 text-2xl"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-semibold text-gray-800">Primary Classes Syllabus</h4>
+                                        <p class="text-gray-600 text-sm">Syllabus for Classes 1-5</p>
+                                        <div class="flex items-center mt-2 text-sm text-gray-500">
+                                            <i class="fas fa-calendar mr-2"></i>
+                                            <span>Updated: Jan 8, 2024</span>
+                                            <i class="fas fa-file mr-2 ml-4"></i>
+                                            <span>PDF • 3.8 MB</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <button class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition">
+                                    <i class="fas fa-download mr-2"></i>Download
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="border rounded-lg p-4 hover:bg-gray-50 transition cursor-pointer">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center">
+                                    <div class="bg-red-100 rounded-lg p-3 mr-4">
+                                        <i class="fas fa-file-pdf text-red-600 text-2xl"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-semibold text-gray-800">Middle Classes Syllabus</h4>
+                                        <p class="text-gray-600 text-sm">Syllabus for Classes 6-8</p>
+                                        <div class="flex items-center mt-2 text-sm text-gray-500">
+                                            <i class="fas fa-calendar mr-2"></i>
+                                            <span>Updated: Jan 6, 2024</span>
+                                            <i class="fas fa-file mr-2 ml-4"></i>
+                                            <span>PDF • 4.5 MB</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <button class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition">
+                                    <i class="fas fa-download mr-2"></i>Download
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Holiday Homework (Hidden by default) -->
+            <div id="homeworkContent" class="max-w-4xl mx-auto hidden">
+                <div class="bg-white rounded-lg shadow-lg p-8">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-6">
+                        <i class="fas fa-home text-orange-600 mr-3"></i>Holiday Homework
+                    </h3>
+                    <div class="space-y-4">
+                        <div class="border rounded-lg p-4 hover:bg-gray-50 transition cursor-pointer">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center">
+                                    <div class="bg-red-100 rounded-lg p-3 mr-4">
+                                        <i class="fas fa-file-pdf text-red-600 text-2xl"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-semibold text-gray-800">Summer Vacation Homework 2024</h4>
+                                        <p class="text-gray-600 text-sm">Holiday assignments for all classes</p>
+                                        <div class="flex items-center mt-2 text-sm text-gray-500">
+                                            <i class="fas fa-calendar mr-2"></i>
+                                            <span>Updated: May 15, 2024</span>
+                                            <i class="fas fa-file mr-2 ml-4"></i>
+                                            <span>PDF • 6.2 MB</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <button class="bg-orange-600 text-white px-4 py-2 rounded-lg hover:bg-orange-700 transition">
+                                    <i class="fas fa-download mr-2"></i>Download
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="border rounded-lg p-4 hover:bg-gray-50 transition cursor-pointer">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center">
+                                    <div class="bg-red-100 rounded-lg p-3 mr-4">
+                                        <i class="fas fa-file-pdf text-red-600 text-2xl"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-semibold text-gray-800">Winter Break Homework</h4>
+                                        <p class="text-gray-600 text-sm">Winter vacation assignments</p>
+                                        <div class="flex items-center mt-2 text-sm text-gray-500">
+                                            <i class="fas fa-calendar mr-2"></i>
+                                            <span>Updated: Dec 20, 2023</span>
+                                            <i class="fas fa-file mr-2 ml-4"></i>
+                                            <span>PDF • 4.8 MB</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <button class="bg-orange-600 text-white px-4 py-2 rounded-lg hover:bg-orange-700 transition">
+                                    <i class="fas fa-download mr-2"></i>Download
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="border rounded-lg p-4 hover:bg-gray-50 transition cursor-pointer">
+                            <div class="flex items-center">
+                                <div class="bg-blue-100 rounded-lg p-3 mr-4">
+                                    <i class="fas fa-file-word text-blue-600 text-2xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800">Project Guidelines</h4>
+                                    <p class="text-gray-600 text-sm">Guidelines for holiday projects</p>
+                                    <div class="flex items-center mt-2 text-sm text-gray-500">
+                                        <i class="fas fa-calendar mr-2"></i>
+                                        <span>Updated: May 10, 2024</span>
+                                        <i class="fas fa-file mr-2 ml-4"></i>
+                                        <span>DOC • 1.5 MB</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="bg-orange-600 text-white px-4 py-2 rounded-lg hover:bg-orange-700 transition">
+                                <i class="fas fa-download mr-2"></i>Download
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Circulars (Hidden by default) -->
+            <div id="circularsContent" class="max-w-4xl mx-auto hidden">
+                <div class="bg-white rounded-lg shadow-lg p-8">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-6">
+                        <i class="fas fa-bullhorn text-purple-600 mr-3"></i>Circulars
+                    </h3>
+                    <div class="space-y-4">
+                        <div class="border rounded-lg p-4 hover:bg-gray-50 transition cursor-pointer">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center">
+                                    <div class="bg-red-100 rounded-lg p-3 mr-4">
+                                        <i class="fas fa-file-pdf text-red-600 text-2xl"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-semibold text-gray-800">Annual Day Notice</h4>
+                                        <p class="text-gray-600 text-sm">Important notice regarding annual day celebration</p>
+                                        <div class="flex items-center mt-2 text-sm text-gray-500">
+                                            <i class="fas fa-calendar mr-2"></i>
+                                            <span>Updated: Jan 18, 2024</span>
+                                            <i class="fas fa-file mr-2 ml-4"></i>
+                                            <span>PDF • 850 KB</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <button class="bg-purple-600 text-white px-4 py-2 rounded-lg hover:bg-purple-700 transition">
+                                    <i class="fas fa-download mr-2"></i>Download
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="border rounded-lg p-4 hover:bg-gray-50 transition cursor-pointer">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center">
+                                    <div class="bg-red-100 rounded-lg p-3 mr-4">
+                                        <i class="fas fa-file-pdf text-red-600 text-2xl"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-semibold text-gray-800">Exam Schedule 2024</h4>
+                                        <p class="text-gray-600 text-sm">Final examination schedule for all classes</p>
+                                        <div class="flex items-center mt-2 text-sm text-gray-500">
+                                            <i class="fas fa-calendar mr-2"></i>
+                                            <span>Updated: Jan 15, 2024</span>
+                                            <i class="fas fa-file mr-2 ml-4"></i>
+                                            <span>PDF • 1.2 MB</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <button class="bg-purple-600 text-white px-4 py-2 rounded-lg hover:bg-purple-700 transition">
+                                    <i class="fas fa-download mr-2"></i>Download
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="border rounded-lg p-4 hover:bg-gray-50 transition cursor-pointer">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center">
+                                    <div class="bg-red-100 rounded-lg p-3 mr-4">
+                                        <i class="fas fa-file-pdf text-red-600 text-2xl"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-semibold text-gray-800">School Timings Change</h4>
+                                        <p class="text-gray-600 text-sm">Notice regarding change in school timings</p>
+                                        <div class="flex items-center mt-2 text-sm text-gray-500">
+                                            <i class="fas fa-calendar mr-2"></i>
+                                            <span>Updated: Jan 10, 2024</span>
+                                            <i class="fas fa-file mr-2 ml-4"></i>
+                                            <span>PDF • 650 KB</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <button class="bg-purple-600 text-white px-4 py-2 rounded-lg hover:bg-purple-700 transition">
+                                    <i class="fas fa-download mr-2"></i>Download
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TC Forms (Hidden by default) -->
+            <div id="tcContent" class="max-w-4xl mx-auto hidden">
+                <div class="bg-white rounded-lg shadow-lg p-8">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-6">
+                        <i class="fas fa-certificate text-indigo-600 mr-3"></i>TC Forms
+                    </h3>
+                    <div class="space-y-4">
+                        <div class="border rounded-lg p-4 hover:bg-gray-50 transition cursor-pointer">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center">
+                                    <div class="bg-blue-100 rounded-lg p-3 mr-4">
+                                        <i class="fas fa-file-word text-blue-600 text-2xl"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-semibold text-gray-800">Transfer Certificate Application</h4>
+                                        <p class="text-gray-600 text-sm">Application form for transfer certificate</p>
+                                        <div class="flex items-center mt-2 text-sm text-gray-500">
+                                            <i class="fas fa-calendar mr-2"></i>
+                                            <span>Updated: Jan 20, 2024</span>
+                                            <i class="fas fa-file mr-2 ml-4"></i>
+                                            <span>DOC • 950 KB</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <button class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition">
+                                    <i class="fas fa-download mr-2"></i>Download
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="border rounded-lg p-4 hover:bg-gray-50 transition cursor-pointer">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center">
+                                    <div class="bg-blue-100 rounded-lg p-3 mr-4">
+                                        <i class="fas fa-file-word text-blue-600 text-2xl"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-semibold text-gray-800">Character Certificate Request</h4>
+                                        <p class="text-gray-600 text-sm">Form for requesting character certificate</p>
+                                        <div class="flex items-center mt-2 text-sm text-gray-500">
+                                            <i class="fas fa-calendar mr-2"></i>
+                                            <span>Updated: Jan 18, 2024</span>
+                                            <i class="fas fa-file mr-2 ml-4"></i>
+                                            <span>DOC • 750 KB</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <button class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition">
+                                    <i class="fas fa-download mr-2"></i>Download
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="border rounded-lg p-4 hover:bg-gray-50 transition cursor-pointer">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center">
+                                    <div class="bg-red-100 rounded-lg p-3 mr-4">
+                                        <i class="fas fa-file-pdf text-red-600 text-2xl"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-semibold text-gray-800">Bonafide Certificate Form</h4>
+                                        <p class="text-gray-600 text-sm">Application for bonafide certificate</p>
+                                        <div class="flex items-center mt-2 text-sm text-gray-500">
+                                            <i class="fas fa-calendar mr-2"></i>
+                                            <span>Updated: Jan 15, 2024</span>
+                                            <i class="fas fa-file mr-2 ml-4"></i>
+                                            <span>PDF • 580 KB</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <button class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition">
+                                    <i class="fas fa-download mr-2"></i>Download
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">
+                        <i class="fas fa-graduation-cap mr-2"></i>Excellence School
+                    </h3>
+                    <p class="text-gray-400 mb-4">
+                        Empowering minds and shaping futures since 1985
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-facebook text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-linkedin text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-white transition">Home</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-white transition">About Us</a></li>
+                        <li><a href="academics.html" class="text-gray-400 hover:text-white transition">Academics</a></li>
+                        <li><a href="downloads.html" class="text-gray-400 hover:text-white transition">Downloads</a></li>
+                        <li><a href="events.html" class="text-gray-400 hover:text-white transition">Events</a></li>
+                        <li><a href="index.html#contact" class="text-gray-400 hover:text-white transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Contact Info</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><i class="fas fa-map-marker-alt mr-2"></i>123 Education Street, Academic City</li>
+                        <li><i class="fas fa-phone mr-2"></i>+91 98765 43210</li>
+                        <li><i class="fas fa-envelope mr-2"></i>info@excellenceschool.edu</li>
+                        <li><i class="fas fa-clock mr-2"></i>Mon-Fri: 8:00 AM - 4:00 PM</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Location</h4>
+                    <div class="bg-gray-800 rounded-lg p-4 h-48 flex items-center justify-center">
+                        <div class="text-center">
+                            <i class="fas fa-map-marked-alt text-4xl text-blue-400 mb-2"></i>
+                            <p class="text-gray-400 text-sm">Interactive Map</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 Excellence School. All rights reserved. | Privacy Policy | Terms of Service</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Category Tab Functionality
+        function showCategory(category) {
+            // Hide all content sections
+            document.getElementById('admissionContent').classList.add('hidden');
+            document.getElementById('syllabusContent').classList.add('hidden');
+            document.getElementById('homeworkContent').classList.add('hidden');
+            document.getElementById('circularsContent').classList.add('hidden');
+            document.getElementById('tcContent').classList.add('hidden');
+            
+            // Show selected content
+            document.getElementById(category + 'Content').classList.remove('hidden');
+            
+            // Update tab styles
+            const tabs = ['admissionTab', 'syllabusTab', 'homeworkTab', 'circularsTab', 'tcTab'];
+            tabs.forEach(tab => {
+                document.getElementById(tab).classList.remove('bg-green-600', 'bg-blue-600', 'bg-orange-600', 'bg-purple-600', 'bg-indigo-600', 'text-white');
+                document.getElementById(tab).classList.add('bg-transparent', 'text-gray-600');
+            });
+            
+            // Set active tab style
+            const activeTab = document.getElementById(category + 'Tab');
+            const colorMap = {
+                'admission': 'bg-green-600',
+                'syllabus': 'bg-blue-600',
+                'homework': 'bg-orange-600',
+                'circulars': 'bg-purple-600',
+                'tc': 'bg-indigo-600'
+            };
+            
+            activeTab.classList.add(colorMap[category], 'text-white');
+            activeTab.classList.remove('bg-transparent', 'text-gray-600');
+        }
+    </script>
+</body>
+</html>

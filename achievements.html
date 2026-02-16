@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Achievements - Excellence School</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation Header -->
+    <header class="fixed top-0 w-full bg-white shadow-md z-50">
+        <nav class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-4">
+                    <div class="text-2xl font-bold text-blue-800">
+                        <i class="fas fa-graduation-cap mr-2"></i>Excellence School
+                    </div>
+                </div>
+                <div class="hidden md:flex space-x-6">
+                    <a href="index.html" class="text-gray-700 hover:text-blue-600 transition">Home</a>
+                    <a href="about.html" class="text-gray-700 hover:text-blue-600 transition">About Us</a>
+                    <a href="academics.html" class="text-gray-700 hover:text-blue-600 transition">Academics</a>
+                    <a href="admissions.html" class="text-gray-700 hover:text-blue-600 transition">Admissions</a>
+                    <a href="student-life.html" class="text-gray-700 hover:text-blue-600 transition">Student Life</a>
+                    <a href="facilities.html" class="text-gray-700 hover:text-blue-600 transition">Facilities</a>
+                    <a href="events.html" class="text-gray-700 hover:text-blue-600 transition">Events</a>
+                    <a href="achievements.html" class="text-blue-600 font-semibold">Achievements</a>
+                    <a href="gallery.html" class="text-gray-700 hover:text-blue-600 transition">Gallery</a>
+                    <a href="index.html#contact" class="text-gray-700 hover:text-blue-600 transition">Contact</a>
+                </div>
+                <div class="flex space-x-4">
+                    <button class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition">
+                        <i class="fas fa-user-plus mr-2"></i>Apply Now
+                    </button>
+                    <button class="md:hidden text-gray-700">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="bg-gradient-to-r from-yellow-600 to-orange-600 text-white py-20 mt-16">
+        <div class="container mx-auto px-4">
+            <div class="text-center">
+                <h1 class="text-4xl md:text-5xl font-bold mb-4">Achievements</h1>
+                <p class="text-xl opacity-90">Celebrating excellence in academics, sports, and beyond</p>
+                <div class="mt-8 flex justify-center space-x-4">
+                    <a href="index.html" class="text-yellow-200 hover:text-white transition">
+                        <i class="fas fa-home mr-2"></i>Home
+                    </a>
+                    <span class="text-yellow-200">/</span>
+                    <span class="text-white">Achievements</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Board Results -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Board Results</h2>
+                <p class="text-gray-600 max-w-3xl mx-auto">
+                    Outstanding academic performance in board examinations
+                </p>
+            </div>
+            
+            <!-- Result Charts -->
+            <div class="grid md:grid-cols-2 gap-8 mb-12">
+                <div class="bg-white rounded-lg shadow-lg p-6">
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">CBSE Results</h3>
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-600">Class 10th:</span>
+                            <span class="text-2xl font-bold text-green-600">98.5%</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-600">Class 12th:</span>
+                            <span class="text-2xl font-bold text-green-600">97.8%</span>
+                        </div>
+                        <div class="bg-green-50 p-3 rounded">
+                            <div class="text-center">
+                                <div class="text-3xl font-bold text-green-600">450+</div>
+                                <div class="text-gray-600">Students appeared</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-lg p-6">
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">ICSE Results</h3>
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-600">Class 10th:</span>
+                            <span class="text-2xl font-bold text-blue-600">97.2%</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-600">Class 12th:</span>
+                            <span class="text-2xl font-bold text-blue-600">96.5%</span>
+                        </div>
+                        <div class="bg-blue-50 p-3 rounded">
+                            <div class="text-center">
+                                <div class="text-3xl font-bold text-blue-600">380+</div>
+                                <div class="text-gray-600">Students appeared</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Subject-wise Performance -->
+            <div class="bg-gray-50 rounded-lg p-6">
+                <h4 class="text-lg font-bold text-gray-800 mb-4">Subject-wise Performance</h4>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                    <div class="text-center">
+                        <div class="bg-white rounded-lg p-4">
+                            <div class="text-2xl font-bold text-purple-600">95%</div>
+                            <div class="text-gray-600">Mathematics</div>
+                        </div>
+                    </div>
+                    <div class="text-center">
+                        <div class="bg-white rounded-lg p-4">
+                            <div class="text-2xl font-bold text-purple-600">93%</div>
+                            <div class="text-gray-600">Science</div>
+                        </div>
+                    </div>
+                    <div class="text-center">
+                        <div class="bg-white rounded-lg p-4">
+                            <div class="text-2xl font-bold text-purple-600">96%</div>
+                            <div class="text-gray-600">English</div>
+                        </div>
+                    </div>
+                    <div class="text-center">
+                        <div class="bg-white rounded-lg p-4">
+                            <div class="text-2xl font-bold text-purple-600">94%</div>
+                            <div class="text-gray-600">Social Studies</div>
+                        </div>
+                    </div>
+                    <div class="text-center">
+                        <div class="bg-white rounded-lg p-4">
+                            <div class="text-2xl font-bold text-purple-600">92%</div>
+                            <div class="text-gray-600">Hindi</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Toppers List -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Academic Toppers</h2>
+                <p class="text-gray-600 max-w-3xl mx-auto">
+                    Recognizing our brightest minds who achieved excellence
+                </p>
+            </div>
+            
+            <!-- Rank Cards -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Rank 1 -->
+                <div class="bg-gradient-to-br from-yellow-400 to-orange-500 rounded-lg shadow-xl p-6 text-white">
+                    <div class="text-center">
+                        <div class="bg-white text-orange-600 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-trophy text-3xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-2">State Topper</h3>
+                        <p class="text-lg font-semibold mb-1">Rahul Sharma</p>
+                        <p class="text-sm opacity-90">Class 12th - 98.8%</p>
+                        <div class="flex justify-center space-x-4 mt-3">
+                            <span class="bg-white text-orange-600 px-3 py-1 rounded-full text-sm">CBSE</span>
+                            <span class="bg-white text-orange-600 px-3 py-1 rounded-full text-sm">Science Stream</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Rank 2 -->
+                <div class="bg-gradient-to-br from-gray-400 to-gray-600 rounded-lg shadow-xl p-6 text-white">
+                    <div class="text-center">
+                        <div class="bg-white text-gray-600 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                            <span class="text-2xl font-bold">2</span>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-2">District Topper</h3>
+                        <p class="text-lg font-semibold mb-1">Priya Patel</p>
+                        <p class="text-sm opacity-90">Class 12th - 97.2%</p>
+                        <div class="flex justify-center space-x-4 mt-3">
+                            <span class="bg-white text-gray-600 px-3 py-1 rounded-full text-sm">ICSE</span>
+                            <span class="bg-white text-gray-600 px-3 py-1 rounded-full text-sm">Commerce Stream</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Rank 3 -->
+                <div class="bg-gradient-to-br from-orange-400 to-red-500 rounded-lg shadow-xl p-6 text-white">
+                    <div class="text-center">
+                        <div class="bg-white text-orange-600 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                            <span class="text-2xl font-bold">3</span>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-2">School Topper</h3>
+                        <p class="text-lg font-semibold mb-1">Amit Kumar</p>
+                        <p class="text-sm opacity-90">Class 10th - 98.5%</p>
+                        <div class="flex justify-center space-x-4 mt-3">
+                            <span class="bg-white text-orange-600 px-3 py-1 rounded-full text-sm">CBSE</span>
+                            <span class="bg-white text-orange-600 px-3 py-1 rounded-full text-sm">Mathematics</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Olympiads -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Olympiad Achievements</h2>
+                <p class="text-gray-600 max-w-3xl mx-auto">
+                    Excellence in national and international competitions
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-white rounded-lg shadow-lg p-6 hover:shadow-xl transition">
+                    <div class="bg-blue-100 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-atom text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Mathematics Olympiad</h3>
+                    <div class="space-y-3">
+                        <div class="flex items-center">
+                            <i class="fas fa-medal text-yellow-500 mr-3"></i>
+                            <span class="text-gray-700">Gold Medal - National Level</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-users text-blue-500 mr-3"></i>
+                            <span class="text-gray-700">15 Students Qualified</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-trophy text-green-500 mr-3"></i>
+                            <span class="text-gray-700">3 Students Selected for IMO</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-lg p-6 hover:shadow-xl transition">
+                    <div class="bg-green-100 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-dna text-green-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Science Olympiad</h3>
+                    <div class="space-y-3">
+                        <div class="flex items-center">
+                            <i class="fas fa-medal text-yellow-500 mr-3"></i>
+                            <span class="text-gray-700">Silver Medal - State Level</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-users text-blue-500 mr-3"></i>
+                            <span class="text-gray-700">12 Students Qualified</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-trophy text-green-500 mr-3"></i>
+                            <span class="text-gray-700">2 Students Selected for INOs</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-lg p-6 hover:shadow-xl transition">
+                    <div class="bg-purple-100 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-laptop-code text-purple-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Computer Olympiad</h3>
+                    <div class="space-y-3">
+                        <div class="flex items-center">
+                            <i class="fas fa-medal text-yellow-500 mr-3"></i>
+                            <span class="text-gray-700">Bronze Medal - Regional Level</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-users text-blue-500 mr-3"></i>
+                            <span class="text-gray-700">8 Students Qualified</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-trophy text-green-500 mr-3"></i>
+                            <span class="text-gray-700">1 Student Selected for IOI</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sports Wins -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Sports Achievements</h2>
+                <p class="text-gray-600 max-w-3xl mx-auto">
+                    Champions on and off the field
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-white rounded-lg shadow-lg p-6 hover:shadow-xl transition">
+                    <div class="bg-orange-100 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-running text-orange-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Athletics Championship</h3>
+                    <div class="space-y-3">
+                        <div class="flex items-center">
+                            <i class="fas fa-trophy text-yellow-500 mr-3"></i>
+                            <span class="text-gray-700">Overall Championship</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-medal text-yellow-500 mr-3"></i>
+                            <span class="text-gray-700">15 Gold Medals</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-record-vinyl text-blue-500 mr-3"></i>
+                            <span class="text-gray-700">5 New Records</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-lg p-6 hover:shadow-xl transition">
+                    <div class="bg-green-100 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-basketball-ball text-green-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Basketball Tournament</h3>
+                    <div class="space-y-3">
+                        <div class="flex items-center">
+                            <i class="fas fa-trophy text-yellow-500 mr-3"></i>
+                            <span class="text-gray-700">District Champions</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-medal text-yellow-500 mr-3"></i>
+                            <span class="text-gray-700">Best Player Award</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-users text-blue-500 mr-3"></i>
+                            <span class="text-gray-700">12 Players Selected</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-lg p-6 hover:shadow-xl transition">
+                    <div class="bg-blue-100 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-swimmer text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Swimming Competition</h3>
+                    <div class="space-y-3">
+                        <div class="flex items-center">
+                            <i class="fas fa-trophy text-yellow-500 mr-3"></i>
+                            <span class="text-gray-700">Regional Champions</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-medal text-yellow-500 mr-3"></i>
+                            <span class="text-gray-700">8 Gold Medals</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-record-vinyl text-blue-500 mr-3"></i>
+                            <span class="text-gray-700">3 New Records</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Inter-school Awards -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Inter-school Awards</h2>
+                <p class="text-gray-600 max-w-3xl mx-auto">
+                    Recognition and accolades from various competitions
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-white rounded-lg shadow-lg p-6 hover:shadow-xl transition">
+                    <div class="bg-purple-100 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-palette text-purple-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Best Cultural School</h3>
+                    <div class="space-y-3">
+                        <div class="flex items-center">
+                            <i class="fas fa-award text-yellow-500 mr-3"></i>
+                            <span class="text-gray-700">State Education Award</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-star text-yellow-500 mr-3"></i>
+                            <span class="text-gray-700">5 Years Running</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-theater-masks text-blue-500 mr-3"></i>
+                            <span class="text-gray-700">Outstanding Productions</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-lg p-6 hover:shadow-xl transition">
+                    <div class="bg-red-100 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-graduation-cap text-red-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Excellence in Education</h3>
+                    <div class="space-y-3">
+                        <div class="flex items-center">
+                            <i class="fas fa-award text-yellow-500 mr-3"></i>
+                            <span class="text-gray-700">National School Award</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-certificate text-blue-500 mr-3"></i>
+                            <span class="text-gray-700">ISO 9001:2015</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-chart-line text-green-500 mr-3"></i>
+                            <span class="text-gray-700">Academic Excellence</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-lg p-6 hover:shadow-xl transition">
+                    <div class="bg-green-100 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-leaf text-green-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Green School Award</h3>
+                    <div class="space-y-3">
+                        <div class="flex items-center">
+                            <i class="fas fa-award text-yellow-500 mr-3"></i>
+                            <span class="text-gray-700">Environmental Excellence</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-seedling text-green-500 mr-3"></i>
+                            <span class="text-gray-700">Sustainability Initiative</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-recycle text-blue-500 mr-3"></i>
+                            <span class="text-gray-700">Waste Management</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-lg p-6 hover:shadow-xl transition">
+                    <div class="bg-blue-100 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-users text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Community Service Award</h3>
+                    <div class="space-y-3">
+                        <div class="flex items-center">
+                            <i class="fas fa-hands-helping text-yellow-500 mr-3"></i>
+                            <span class="text-gray-700">Social Impact Award</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-heart text-red-500 mr-3"></i>
+                            <span class="text-gray-700">5000+ Service Hours</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-project-diagram text-blue-500 mr-3"></i>
+                            <span class="text-gray-700">20 Outreach Programs</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">
+                        <i class="fas fa-graduation-cap mr-2"></i>Excellence School
+                    </h3>
+                    <p class="text-gray-400 mb-4">
+                        Empowering minds and shaping futures since 1985
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-facebook text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-linkedin text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-white transition">Home</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-white transition">About Us</a></li>
+                        <li><a href="academics.html" class="text-gray-400 hover:text-white transition">Academics</a></li>
+                        <li><a href="events.html" class="text-gray-400 hover:text-white transition">Events</a></li>
+                        <li><a href="achievements.html" class="text-gray-400 hover:text-white transition">Achievements</a></li>
+                        <li><a href="index.html#contact" class="text-gray-400 hover:text-white transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Contact Info</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><i class="fas fa-map-marker-alt mr-2"></i>123 Education Street, Academic City</li>
+                        <li><i class="fas fa-phone mr-2"></i>+91 98765 43210</li>
+                        <li><i class="fas fa-envelope mr-2"></i>info@excellenceschool.edu</li>
+                        <li><i class="fas fa-clock mr-2"></i>Mon-Fri: 8:00 AM - 4:00 PM</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Location</h4>
+                    <div class="bg-gray-800 rounded-lg p-4 h-48 flex items-center justify-center">
+                        <div class="text-center">
+                            <i class="fas fa-map-marked-alt text-4xl text-blue-400 mb-2"></i>
+                            <p class="text-gray-400 text-sm">Interactive Map</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 Excellence School. All rights reserved. | Privacy Policy | Terms of Service</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

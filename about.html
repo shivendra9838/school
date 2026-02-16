@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Excellence School</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation Header -->
+    <header class="fixed top-0 w-full bg-white shadow-md z-50">
+        <nav class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-4">
+                    <div class="text-2xl font-bold text-blue-800">
+                        <i class="fas fa-graduation-cap mr-2"></i>Excellence School
+                    </div>
+                </div>
+                <div class="hidden md:flex space-x-6">
+                    <a href="index.html" class="text-gray-700 hover:text-blue-600 transition">Home</a>
+                    <a href="about.html" class="text-blue-600 font-semibold">About Us</a>
+                    <a href="index.html#academics" class="text-gray-700 hover:text-blue-600 transition">Academics</a>
+                    <a href="index.html#facilities" class="text-gray-700 hover:text-blue-600 transition">Facilities</a>
+                    <a href="index.html#events" class="text-gray-700 hover:text-blue-600 transition">Events</a>
+                    <a href="index.html#gallery" class="text-gray-700 hover:text-blue-600 transition">Gallery</a>
+                    <a href="index.html#contact" class="text-gray-700 hover:text-blue-600 transition">Contact</a>
+                </div>
+                <div class="flex space-x-4">
+                    <button class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition">
+                        <i class="fas fa-user-plus mr-2"></i>Apply Now
+                    </button>
+                    <button class="md:hidden text-gray-700">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="bg-gradient-to-r from-blue-600 to-blue-800 text-white py-20 mt-16">
+        <div class="container mx-auto px-4">
+            <div class="text-center">
+                <h1 class="text-4xl md:text-5xl font-bold mb-4">About Us</h1>
+                <p class="text-xl opacity-90">Discover our journey, values, and commitment to excellence</p>
+                <div class="mt-8 flex justify-center space-x-4">
+                    <a href="index.html" class="text-blue-200 hover:text-white transition">
+                        <i class="fas fa-home mr-2"></i>Home
+                    </a>
+                    <span class="text-blue-200">/</span>
+                    <span class="text-white">About Us</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- School Overview -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-4xl font-bold text-gray-800 mb-6">School Overview</h2>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Excellence School stands as a beacon of educational excellence, nurturing young minds 
+                        for over three decades. Founded in 1985, we have grown from a modest institution to a 
+                        premier educational establishment that combines traditional values with modern pedagogy.
+                    </p>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Our sprawling 10-acre campus provides the perfect environment for holistic development, 
+                        featuring state-of-the-art facilities, lush green spaces, and infrastructure designed 
+                        to inspire learning and creativity.
+                    </p>
+                    <div class="grid grid-cols-2 gap-6 mb-6">
+                        <div class="bg-blue-50 p-4 rounded-lg">
+                            <div class="text-2xl font-bold text-blue-600 mb-1">10 Acres</div>
+                            <div class="text-gray-600">Campus Area</div>
+                        </div>
+                        <div class="bg-green-50 p-4 rounded-lg">
+                            <div class="text-2xl font-bold text-green-600 mb-1">3000+</div>
+                            <div class="text-gray-600">Students</div>
+                        </div>
+                        <div class="bg-purple-50 p-4 rounded-lg">
+                            <div class="text-2xl font-bold text-purple-600 mb-1">150+</div>
+                            <div class="text-gray-600">Faculty Members</div>
+                        </div>
+                        <div class="bg-orange-50 p-4 rounded-lg">
+                            <div class="text-2xl font-bold text-orange-600 mb-1">1:20</div>
+                            <div class="text-gray-600">Student-Teacher Ratio</div>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" 
+                         alt="School Campus" class="rounded-lg shadow-xl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision & Mission -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Vision & Mission</h2>
+                <p class="text-gray-600 max-w-3xl mx-auto">
+                    Our guiding principles shape every aspect of educational experience we provide
+                </p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white rounded-lg shadow-lg p-8">
+                    <div class="bg-blue-100 rounded-full w-16 h-16 flex items-center justify-center mb-6">
+                        <i class="fas fa-eye text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Our Vision</h3>
+                    <p class="text-gray-600 leading-relaxed mb-4">
+                        To be a globally recognized educational institution that nurtures innovative thinkers, 
+                        compassionate leaders, and lifelong learners who contribute meaningfully to society.
+                    </p>
+                    <p class="text-gray-600 leading-relaxed">
+                        We envision creating an ecosystem where every student discovers their unique potential 
+                        and develops the skills, knowledge, and values needed to thrive in an ever-changing world.
+                    </p>
+                </div>
+                <div class="bg-white rounded-lg shadow-lg p-8">
+                    <div class="bg-green-100 rounded-full w-16 h-16 flex items-center justify-center mb-6">
+                        <i class="fas fa-bullseye text-green-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Our Mission</h3>
+                    <ul class="text-gray-600 space-y-3">
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                            <span>Provide holistic education that balances academic excellence with character development</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                            <span>Foster innovation, creativity, and critical thinking through modern teaching methodologies</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                            <span>Create inclusive learning environment that celebrates diversity and individuality</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                            <span>Develop responsible global citizens with strong ethical foundations</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                            <span>Continuously evolve our educational practices to meet future challenges</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chairman Message -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Chairman's Message</h2>
+            </div>
+            <div class="max-w-4xl mx-auto">
+                <div class="bg-gradient-to-r from-blue-50 to-indigo-50 rounded-lg p-8 md:p-12">
+                    <div class="grid md:grid-cols-3 gap-8 items-center">
+                        <div class="md:col-span-1">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=150&q=80" 
+                                 alt="Chairman" class="w-32 h-32 rounded-full mx-auto shadow-lg">
+                            <div class="text-center mt-4">
+                                <h4 class="font-bold text-gray-800">Dr. Rajesh Malhotra</h4>
+                                <p class="text-gray-600 text-sm">Chairman</p>
+                                <p class="text-gray-500 text-xs mt-1">Since 1985</p>
+                            </div>
+                        </div>
+                        <div class="md:col-span-2">
+                            <div class="text-gray-700 leading-relaxed">
+                                <p class="mb-4 italic">
+                                    "Education is the most powerful tool we can use to change the world. At Excellence School, 
+                                    we believe in nurturing not just brilliant minds, but compassionate hearts and strong character."
+                                </p>
+                                <p class="mb-4">
+                                    When I founded this institution in 1985, my vision was simple yet profound: to create an 
+                                    educational space where every child could discover their unique potential and develop into 
+                                    a well-rounded individual ready to face the challenges of tomorrow.
+                                </p>
+                                <p class="mb-4">
+                                    Today, as I look back at our journey of nearly four decades, I am filled with immense pride 
+                                    seeing thousands of our alumni making significant contributions across various fields globally. 
+                                    Their success stories are a testament to our commitment to excellence and innovation in education.
+                                </p>
+                                <p>
+                                    As we move forward, we remain dedicated to our core values of integrity, excellence, and 
+                                    service, ensuring that Excellence School continues to be a beacon of quality education for 
+                                    generations to come.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Principal Message -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Principal's Message</h2>
+            </div>
+            <div class="max-w-4xl mx-auto">
+                <div class="bg-white rounded-lg shadow-lg p-8 md:p-12">
+                    <div class="grid md:grid-cols-3 gap-8 items-center">
+                        <div class="md:col-span-2 order-2 md:order-1">
+                            <div class="text-gray-700 leading-relaxed">
+                                <p class="mb-4 italic">
+                                    "In today's rapidly evolving world, education must go beyond textbooks and examinations. 
+                                    It must prepare students for life, instill in them a love for learning, and equip them with 
+                                    the skills to navigate uncertainty with confidence."
+                                </p>
+                                <p class="mb-4">
+                                    At Excellence School, we are committed to creating a learning environment that fosters 
+                                    curiosity, creativity, and critical thinking. Our dedicated team of educators works tirelessly 
+                                    to ensure that each student receives personalized attention and guidance tailored to their 
+                                    unique learning style.
+                                </p>
+                                <p class="mb-4">
+                                    We believe in the power of experiential learning, where students don't just memorize facts but 
+                                    understand concepts through hands-on activities, projects, and real-world applications. Our 
+                                    state-of-the-art facilities and innovative teaching methodologies create the perfect ecosystem 
+                                    for holistic development.
+                                </p>
+                                <p>
+                                    As we embrace the future, we remain rooted in our values while adapting to new educational 
+                                    paradigms. Together, we are shaping the leaders and innovators of tomorrow who will make 
+                                    a positive impact on the world.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="md:col-span-1 order-1 md:order-2">
+                            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=150&q=80" 
+                                 alt="Principal" class="w-32 h-32 rounded-full mx-auto shadow-lg">
+                            <div class="text-center mt-4">
+                                <h4 class="font-bold text-gray-800">Dr. Sarah Johnson</h4>
+                                <p class="text-gray-600 text-sm">Principal</p>
+                                <p class="text-gray-500 text-xs mt-1">M.Ed., Ph.D. in Educational Leadership</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- School History Timeline -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">School History</h2>
+                <p class="text-gray-600 max-w-3xl mx-auto">
+                    Our journey of excellence spanning nearly four decades
+                </p>
+            </div>
+            <div class="max-w-4xl mx-auto">
+                <div class="relative">
+                    <!-- Timeline Line -->
+                    <div class="absolute left-1/2 transform -translate-x-1/2 w-1 h-full bg-blue-200"></div>
+                    
+                    <!-- Timeline Events -->
+                    <div class="space-y-12">
+                        <!-- 1985 -->
+                        <div class="flex items-center">
+                            <div class="w-1/2 pr-8 text-right">
+                                <div class="bg-white p-6 rounded-lg shadow-lg">
+                                    <h3 class="text-xl font-bold text-gray-800 mb-2">1985</h3>
+                                    <h4 class="text-lg font-semibold text-blue-600 mb-2">The Beginning</h4>
+                                    <p class="text-gray-600">
+                                        Founded with just 50 students and 5 teachers in a small building with a vision 
+                                        to provide quality education.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center z-10">
+                                <i class="fas fa-flag text-white"></i>
+                            </div>
+                            <div class="w-1/2 pl-8"></div>
+                        </div>
+
+                        <!-- 1995 -->
+                        <div class="flex items-center">
+                            <div class="w-1/2 pr-8"></div>
+                            <div class="w-12 h-12 bg-green-600 rounded-full flex items-center justify-center z-10">
+                                <i class="fas fa-building text-white"></i>
+                            </div>
+                            <div class="w-1/2 pl-8">
+                                <div class="bg-white p-6 rounded-lg shadow-lg">
+                                    <h3 class="text-xl font-bold text-gray-800 mb-2">1995</h3>
+                                    <h4 class="text-lg font-semibold text-green-600 mb-2">Campus Expansion</h4>
+                                    <p class="text-gray-600">
+                                        Moved to current 10-acre campus with new infrastructure, laboratories, and sports facilities.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 2000 -->
+                        <div class="flex items-center">
+                            <div class="w-1/2 pr-8 text-right">
+                                <div class="bg-white p-6 rounded-lg shadow-lg">
+                                    <h3 class="text-xl font-bold text-gray-800 mb-2">2000</h3>
+                                    <h4 class="text-lg font-semibold text-purple-600 mb-2">CBSE Affiliation</h4>
+                                    <p class="text-gray-600">
+                                        Received CBSE affiliation, expanding our academic reach and recognition nationally.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="w-12 h-12 bg-purple-600 rounded-full flex items-center justify-center z-10">
+                                <i class="fas fa-certificate text-white"></i>
+                            </div>
+                            <div class="w-1/2 pl-8"></div>
+                        </div>
+
+                        <!-- 2010 -->
+                        <div class="flex items-center">
+                            <div class="w-1/2 pr-8"></div>
+                            <div class="w-12 h-12 bg-orange-600 rounded-full flex items-center justify-center z-10">
+                                <i class="fas fa-award text-white"></i>
+                            </div>
+                            <div class="w-1/2 pl-8">
+                                <div class="bg-white p-6 rounded-lg shadow-lg">
+                                    <h3 class="text-xl font-bold text-gray-800 mb-2">2010</h3>
+                                    <h4 class="text-lg font-semibold text-orange-600 mb-2">ICSE Affiliation</h4>
+                                    <p class="text-gray-600">
+                                        Added ICSE curriculum, becoming one of the few schools with dual board affiliation.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 2015 -->
+                        <div class="flex items-center">
+                            <div class="w-1/2 pr-8 text-right">
+                                <div class="bg-white p-6 rounded-lg shadow-lg">
+                                    <h3 class="text-xl font-bold text-gray-800 mb-2">2015</h3>
+                                    <h4 class="text-lg font-semibold text-red-600 mb-2">Digital Transformation</h4>
+                                    <p class="text-gray-600">
+                                        Introduced smart classrooms, digital learning platforms, and modern educational technology.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="w-12 h-12 bg-red-600 rounded-full flex items-center justify-center z-10">
+                                <i class="fas fa-laptop text-white"></i>
+                            </div>
+                            <div class="w-1/2 pl-8"></div>
+                        </div>
+
+                        <!-- 2020 -->
+                        <div class="flex items-center">
+                            <div class="w-1/2 pr-8"></div>
+                            <div class="w-12 h-12 bg-teal-600 rounded-full flex items-center justify-center z-10">
+                                <i class="fas fa-globe text-white"></i>
+                            </div>
+                            <div class="w-1/2 pl-8">
+                                <div class="bg-white p-6 rounded-lg shadow-lg">
+                                    <h3 class="text-xl font-bold text-gray-800 mb-2">2020</h3>
+                                    <h4 class="text-lg font-semibold text-teal-600 mb-2">Global Recognition</h4>
+                                    <p class="text-gray-600">
+                                        Received international accreditation and established partnerships with schools worldwide.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Present -->
+                        <div class="flex items-center">
+                            <div class="w-1/2 pr-8 text-right">
+                                <div class="bg-white p-6 rounded-lg shadow-lg border-2 border-blue-500">
+                                    <h3 class="text-xl font-bold text-gray-800 mb-2">Present</h3>
+                                    <h4 class="text-lg font-semibold text-blue-600 mb-2">Excellence Continues</h4>
+                                    <p class="text-gray-600">
+                                        3000+ students, 150+ faculty members, and a legacy of producing leaders across various fields.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center z-10">
+                                <i class="fas fa-star text-white"></i>
+                            </div>
+                            <div class="w-1/2 pl-8"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Affiliation & Certificates -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Affiliation & Certificates</h2>
+                <p class="text-gray-600 max-w-3xl mx-auto">
+                    Our commitment to quality education is recognized by prestigious educational bodies
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+                <div class="bg-white rounded-lg shadow-lg p-6 text-center">
+                    <div class="bg-blue-100 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-graduation-cap text-blue-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">CBSE Affiliation</h3>
+                    <p class="text-gray-600 mb-2">Central Board of Secondary Education</p>
+                    <p class="text-sm text-gray-500">Affiliation No: 2730123</p>
+                    <p class="text-sm text-gray-500">Since 2000</p>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-lg p-6 text-center">
+                    <div class="bg-green-100 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-certificate text-green-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">ICSE Affiliation</h3>
+                    <p class="text-gray-600 mb-2">Council for Indian School Certificate</p>
+                    <p class="text-sm text-gray-500">Affiliation No: KA045</p>
+                    <p class="text-sm text-gray-500">Since 2010</p>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-lg p-6 text-center">
+                    <div class="bg-purple-100 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-globe text-purple-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">International Accreditation</h3>
+                    <p class="text-gray-600 mb-2">AdvancED Accreditation</p>
+                    <p class="text-sm text-gray-500">Accreditation ID: EDU-2020-4567</p>
+                    <p class="text-sm text-gray-500">Since 2020</p>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-lg p-6 text-center">
+                    <div class="bg-orange-100 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-award text-orange-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">ISO Certification</h3>
+                    <p class="text-gray-600 mb-2">ISO 9001:2015</p>
+                    <p class="text-sm text-gray-500">Quality Management System</p>
+                    <p class="text-sm text-gray-500">Since 2018</p>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-lg p-6 text-center">
+                    <div class="bg-red-100 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-shield-alt text-red-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Safety Certification</h3>
+                    <p class="text-gray-600 mb-2">Safe School Certification</p>
+                    <p class="text-sm text-gray-500">National Safety Council</p>
+                    <p class="text-sm text-gray-500">Since 2019</p>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-lg p-6 text-center">
+                    <div class="bg-teal-100 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-leaf text-teal-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Green School Award</h3>
+                    <p class="text-gray-600 mb-2">Environmental Excellence</p>
+                    <p class="text-sm text-gray-500">Ministry of Environment</p>
+                    <p class="text-sm text-gray-500">Since 2021</p>
+                </div>
+            </div>
+            
+            <!-- Certificate Gallery -->
+            <div class="bg-white rounded-lg shadow-lg p-8">
+                <h3 class="text-2xl font-bold text-gray-800 mb-6 text-center">Our Certificates & Recognitions</h3>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                    <div class="bg-gray-100 rounded-lg p-4 text-center hover:bg-gray-200 transition cursor-pointer">
+                        <i class="fas fa-file-pdf text-red-600 text-3xl mb-2"></i>
+                        <p class="text-sm text-gray-700">CBSE Certificate</p>
+                    </div>
+                    <div class="bg-gray-100 rounded-lg p-4 text-center hover:bg-gray-200 transition cursor-pointer">
+                        <i class="fas fa-file-pdf text-red-600 text-3xl mb-2"></i>
+                        <p class="text-sm text-gray-700">ICSE Certificate</p>
+                    </div>
+                    <div class="bg-gray-100 rounded-lg p-4 text-center hover:bg-gray-200 transition cursor-pointer">
+                        <i class="fas fa-file-pdf text-red-600 text-3xl mb-2"></i>
+                        <p class="text-sm text-gray-700">ISO Certificate</p>
+                    </div>
+                    <div class="bg-gray-100 rounded-lg p-4 text-center hover:bg-gray-200 transition cursor-pointer">
+                        <i class="fas fa-file-pdf text-red-600 text-3xl mb-2"></i>
+                        <p class="text-sm text-gray-700">Safety Certificate</p>
+                    </div>
+                    <div class="bg-gray-100 rounded-lg p-4 text-center hover:bg-gray-200 transition cursor-pointer">
+                        <i class="fas fa-file-pdf text-red-600 text-3xl mb-2"></i>
+                        <p class="text-sm text-gray-700">Green School Award</p>
+                    </div>
+                    <div class="bg-gray-100 rounded-lg p-4 text-center hover:bg-gray-200 transition cursor-pointer">
+                        <i class="fas fa-file-pdf text-red-600 text-3xl mb-2"></i>
+                        <p class="text-sm text-gray-700">Excellence Award</p>
+                    </div>
+                    <div class="bg-gray-100 rounded-lg p-4 text-center hover:bg-gray-200 transition cursor-pointer">
+                        <i class="fas fa-file-pdf text-red-600 text-3xl mb-2"></i>
+                        <p class="text-sm text-gray-700">Innovation Award</p>
+                    </div>
+                    <div class="bg-gray-100 rounded-lg p-4 text-center hover:bg-gray-200 transition cursor-pointer">
+                        <i class="fas fa-file-pdf text-red-600 text-3xl mb-2"></i>
+                        <p class="text-sm text-gray-700">Sports Excellence</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">
+                        <i class="fas fa-graduation-cap mr-2"></i>Excellence School
+                    </h3>
+                    <p class="text-gray-400 mb-4">
+                        Empowering minds and shaping futures since 1985
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-facebook text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-linkedin text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-white transition">Home</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-white transition">About Us</a></li>
+                        <li><a href="index.html#academics" class="text-gray-400 hover:text-white transition">Academics</a></li>
+                        <li><a href="index.html#facilities" class="text-gray-400 hover:text-white transition">Facilities</a></li>
+                        <li><a href="index.html#contact" class="text-gray-400 hover:text-white transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Contact Info</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><i class="fas fa-map-marker-alt mr-2"></i>123 Education Street, Academic City</li>
+                        <li><i class="fas fa-phone mr-2"></i>+91 98765 43210</li>
+                        <li><i class="fas fa-envelope mr-2"></i>info@excellenceschool.edu</li>
+                        <li><i class="fas fa-clock mr-2"></i>Mon-Fri: 8:00 AM - 4:00 PM</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Location</h4>
+                    <div class="bg-gray-800 rounded-lg p-4 h-48 flex items-center justify-center">
+                        <div class="text-center">
+                            <i class="fas fa-map-marked-alt text-4xl text-blue-400 mb-2"></i>
+                            <p class="text-gray-400 text-sm">Interactive Map</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 Excellence School. All rights reserved. | Privacy Policy | Terms of Service</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

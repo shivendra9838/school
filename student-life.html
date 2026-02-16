@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Life - Excellence School</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="responsive-styles.css">
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation Header -->
+    <header class="fixed top-0 w-full bg-white shadow-md z-50">
+        <nav class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-4">
+                    <div class="text-2xl font-bold text-blue-800">
+                        <i class="fas fa-graduation-cap mr-2"></i>Excellence School
+                    </div>
+                </div>
+                <div class="hidden md:flex space-x-6">
+                    <a href="index.html" class="text-gray-700 hover:text-blue-600 transition">Home</a>
+                    <a href="about.html" class="text-gray-700 hover:text-blue-600 transition">About Us</a>
+                    <a href="academics.html" class="text-gray-700 hover:text-blue-600 transition">Academics</a>
+                    <a href="admissions.html" class="text-gray-700 hover:text-blue-600 transition">Admissions</a>
+                    <a href="student-life.html" class="text-blue-600 font-semibold">Student Life</a>
+                    <a href="facilities.html" class="text-gray-700 hover:text-blue-600 transition">Facilities</a>
+                    <a href="events.html" class="text-gray-700 hover:text-blue-600 transition">Events</a>
+                    <a href="faculty.html" class="text-gray-700 hover:text-blue-600 transition">Faculty & Staff</a>
+                    <a href="achievements.html" class="text-gray-700 hover:text-blue-600 transition">Achievements</a>
+                    <a href="gallery.html" class="text-gray-700 hover:text-blue-600 transition">Gallery</a>
+                    <a href="portal.html" class="text-gray-700 hover:text-blue-600 transition">Portal</a>
+                    <a href="downloads.html" class="text-gray-700 hover:text-blue-600 transition">Downloads</a>
+                    <a href="contact.html" class="text-gray-700 hover:text-blue-600 transition">Contact Us</a>
+                </div>
+                <div class="flex space-x-4">
+                    <button class="hidden md:block bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition">
+                        <i class="fas fa-user-plus mr-2"></i>Apply Now
+                    </button>
+                    <button class="md:hidden text-gray-700" onclick="toggleMobileMenu()">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="hidden md:hidden bg-white border-t">
+            <div class="container mx-auto px-4 py-4">
+                <div class="space-y-3">
+                    <a href="index.html" class="block text-gray-700 hover:text-blue-600 transition py-2">Home</a>
+                    <a href="about.html" class="block text-gray-700 hover:text-blue-600 transition py-2">About Us</a>
+                    <a href="academics.html" class="block text-gray-700 hover:text-blue-600 transition py-2">Academics</a>
+                    <a href="admissions.html" class="block text-gray-700 hover:text-blue-600 transition py-2">Admissions</a>
+                    <a href="student-life.html" class="block text-gray-700 hover:text-blue-600 transition py-2">Student Life</a>
+                    <a href="facilities.html" class="block text-gray-700 hover:text-blue-600 transition py-2">Facilities</a>
+                    <a href="events.html" class="block text-gray-700 hover:text-blue-600 transition py-2">Events</a>
+                    <a href="faculty.html" class="block text-gray-700 hover:text-blue-600 transition py-2">Faculty & Staff</a>
+                    <a href="achievements.html" class="block text-gray-700 hover:text-blue-600 transition py-2">Achievements</a>
+                    <a href="gallery.html" class="block text-gray-700 hover:text-blue-600 transition py-2">Gallery</a>
+                    <a href="portal.html" class="block text-gray-700 hover:text-blue-600 transition py-2">Portal</a>
+                    <a href="downloads.html" class="block text-gray-700 hover:text-blue-600 transition py-2">Downloads</a>
+                    <a href="contact.html" class="block text-gray-700 hover:text-blue-600 transition py-2">Contact Us</a>
+                    <div class="pt-3 border-t">
+                        <button class="w-full bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition">
+                            <i class="fas fa-user-plus mr-2"></i>Apply Now
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="bg-gradient-to-r from-purple-600 to-pink-600 text-white py-20 mt-16">
+        <div class="container mx-auto px-4">
+            <div class="text-center">
+                <h1 class="text-4xl md:text-5xl font-bold mb-4">Student Life</h1>
+                <p class="text-xl opacity-90">Holistic development beyond academics</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Clubs & Activities</h2>
+                <p class="text-gray-600 max-w-3xl mx-auto">
+                    Discover our vibrant student life with numerous clubs and activities
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-white rounded-lg shadow-lg p-6 hover:shadow-xl transition">
+                    <div class="bg-blue-100 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-microscope text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Science Club</h3>
+                    <p class="text-gray-600">Explore the wonders of science through experiments and projects</p>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-lg p-6 hover:shadow-xl transition">
+                    <div class="bg-green-100 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-running text-green-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Sports Club</h3>
+                    <p class="text-gray-600">Develop teamwork and fitness through various sports activities</p>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-lg p-6 hover:shadow-xl transition">
+                    <div class="bg-purple-100 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-music text-purple-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Music Club</h3>
+                    <p class="text-gray-600">Express creativity through music and performing arts</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="text-center text-gray-400">
+                <p>&copy; 2024 Excellence School. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky CTA Button for Mobile -->
+    <div class="fixed bottom-6 right-6 md:hidden z-40">
+        <button class="bg-orange-500 text-white px-6 py-3 rounded-full shadow-lg hover:bg-orange-600 transition transform hover:scale-105 flex items-center">
+            <i class="fas fa-user-plus mr-2"></i>
+            <span class="font-semibold">Apply Now</span>
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        function toggleMobileMenu() {
+            const mobileMenu = document.getElementById('mobileMenu');
+            mobileMenu.classList.toggle('hidden');
+        }
+    </script>
+</body>
+</html>

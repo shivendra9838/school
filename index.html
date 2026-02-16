@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Excellence School - Premier Education Institution</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="responsive-styles.css">
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation Header -->
+    <header class="fixed top-0 w-full bg-white shadow-md z-50">
+        <nav class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-4">
+                    <div class="text-2xl font-bold text-blue-800">
+                        <i class="fas fa-graduation-cap mr-2"></i>Excellence School
+                    </div>
+                </div>
+                <div class="hidden md:flex space-x-6">
+                    <a href="#home" class="text-gray-700 hover:text-blue-600 transition">Home</a>
+                    <a href="about.html" class="text-gray-700 hover:text-blue-600 transition">About Us</a>
+                    <a href="academics.html" class="text-gray-700 hover:text-blue-600 transition">Academics</a>
+                    <a href="admissions.html" class="text-gray-700 hover:text-blue-600 transition">Admissions</a>
+                    <a href="student-life.html" class="text-gray-700 hover:text-blue-600 transition">Student Life</a>
+                    <a href="facilities.html" class="text-gray-700 hover:text-blue-600 transition">Facilities</a>
+                    <a href="events.html" class="text-gray-700 hover:text-blue-600 transition">Events</a>
+                    <a href="faculty.html" class="text-gray-700 hover:text-blue-600 transition">Faculty & Staff</a>
+                    <a href="achievements.html" class="text-gray-700 hover:text-blue-600 transition">Achievements</a>
+                    <a href="gallery.html" class="text-gray-700 hover:text-blue-600 transition">Gallery</a>
+                    <a href="portal.html" class="text-gray-700 hover:text-blue-600 transition">Portal</a>
+                    <a href="downloads.html" class="text-gray-700 hover:text-blue-600 transition">Downloads</a>
+                    <a href="contact.html" class="text-gray-700 hover:text-blue-600 transition">Contact Us</a>
+                </div>
+                <div class="flex space-x-4">
+                    <button class="hidden md:block bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition">
+                        <i class="fas fa-user-plus mr-2"></i>Apply Now
+                    </button>
+                    <button class="md:hidden text-gray-700" onclick="toggleMobileMenu()">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="hidden md:hidden bg-white border-t">
+            <div class="container mx-auto px-4 py-4">
+                <div class="space-y-3">
+                    <a href="#home" class="block text-gray-700 hover:text-blue-600 transition py-2">Home</a>
+                    <a href="about.html" class="block text-gray-700 hover:text-blue-600 transition py-2">About Us</a>
+                    <a href="academics.html" class="block text-gray-700 hover:text-blue-600 transition py-2">Academics</a>
+                    <a href="admissions.html" class="block text-gray-700 hover:text-blue-600 transition py-2">Admissions</a>
+                    <a href="student-life.html" class="block text-gray-700 hover:text-blue-600 transition py-2">Student Life</a>
+                    <a href="facilities.html" class="block text-gray-700 hover:text-blue-600 transition py-2">Facilities</a>
+                    <a href="events.html" class="block text-gray-700 hover:text-blue-600 transition py-2">Events</a>
+                    <a href="faculty.html" class="block text-gray-700 hover:text-blue-600 transition py-2">Faculty & Staff</a>
+                    <a href="achievements.html" class="block text-gray-700 hover:text-blue-600 transition py-2">Achievements</a>
+                    <a href="gallery.html" class="block text-gray-700 hover:text-blue-600 transition py-2">Gallery</a>
+                    <a href="portal.html" class="block text-gray-700 hover:text-blue-600 transition py-2">Portal</a>
+                    <a href="downloads.html" class="block text-gray-700 hover:text-blue-600 transition py-2">Downloads</a>
+                    <a href="contact.html" class="block text-gray-700 hover:text-blue-600 transition py-2">Contact Us</a>
+                    <div class="pt-3 border-t">
+                        <button class="w-full bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition">
+                            <i class="fas fa-user-plus mr-2"></i>Apply Now
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative min-h-screen mt-16">
+        <div class="absolute inset-0">
+            <img src="https://images.unsplash.com/photo-1581078426770-6d336e5de7bf?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1740&q=80" 
+                 alt="School Campus" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+        </div>
+        <div class="relative container mx-auto px-4 h-full flex items-center">
+            <div class="text-white max-w-3xl">
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6">Welcome to Excellence School</h1>
+                <p class="text-lg md:text-xl lg:text-2xl mb-8">Empowering Minds, Shaping Futures Since 1985</p>
+                <div class="flex flex-col sm:flex-wrap sm:flex-row gap-4">
+                    <button class="bg-blue-600 text-white px-6 py-3 sm:px-8 sm:py-4 rounded-lg text-base sm:text-lg font-semibold hover:bg-blue-700 transition transform hover:scale-105 w-full sm:w-auto">
+                        <i class="fas fa-rocket mr-2"></i>Admissions Open
+                    </button>
+                    <button class="bg-transparent border-2 border-white text-white px-6 py-3 sm:px-8 sm:py-4 rounded-lg text-base sm:text-lg font-semibold hover:bg-white hover:text-gray-900 transition w-full sm:w-auto">
+                        <i class="fas fa-book mr-2"></i>Download Prospectus
+                    </button>
+                    <button class="bg-transparent border-2 border-white text-white px-6 py-3 sm:px-8 sm:py-4 rounded-lg text-base sm:text-lg font-semibold hover:bg-white hover:text-gray-900 transition w-full sm:w-auto">
+                        <i class="fas fa-video mr-2"></i>Virtual Tour
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Highlights Strip -->
+    <section class="bg-blue-800 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div class="transform hover:scale-105 transition">
+                    <div class="text-3xl font-bold mb-2">CBSE & ICSE</div>
+                    <div class="text-blue-200">Dual Affiliation</div>
+                </div>
+                <div class="transform hover:scale-105 transition">
+                    <div class="text-3xl font-bold mb-2">38+</div>
+                    <div class="text-blue-200">Years of Excellence</div>
+                </div>
+                <div class="transform hover:scale-105 transition">
+                    <div class="text-3xl font-bold mb-2">3000+</div>
+                    <div class="text-blue-200">Students</div>
+                </div>
+                <div class="transform hover:scale-105 transition">
+                    <div class="text-3xl font-bold mb-2">50+</div>
+                    <div class="text-blue-200">Awards & Rankings</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Snapshot -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-4xl font-bold text-gray-800 mb-6">About Excellence School</h2>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Excellence School has been a beacon of quality education for over three decades. 
+                        We are committed to nurturing young minds through innovative teaching methods, 
+                        state-of-the-art facilities, and a holistic approach to education that prepares 
+                        students for the challenges of tomorrow.
+                    </p>
+                    <div class="bg-blue-50 p-6 rounded-lg mb-6">
+                        <div class="flex items-start space-x-4">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=150&q=80" 
+                                 alt="Principal" class="w-20 h-20 rounded-full">
+                            <div>
+                                <h4 class="font-bold text-gray-800 mb-2">Message from Principal</h4>
+                                <p class="text-gray-600 italic">
+                                    "Education is not just about academics; it's about building character, 
+                                    fostering creativity, and developing lifelong learners who will contribute 
+                                    positively to society."
+                                </p>
+                                <p class="text-sm text-gray-500 mt-2">- Dr. Sarah Johnson</p>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition">
+                        Read More <i class="fas fa-arrow-right ml-2"></i>
+                    </button>
+                </div>
+                <div>
+                    <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" 
+                         alt="School Campus" class="w-full h-full object-cover rounded-lg shadow-xl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- School Campus Showcase -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Our Beautiful Campus</h2>
+                <p class="text-gray-600 max-w-3xl mx-auto">
+                    Explore our state-of-the-art facilities and vibrant learning environment
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8 mb-12">
+                <div class="relative overflow-hidden rounded-lg shadow-xl">
+                    <img src="https://images.unsplash.com/photo-1581078426770-6d336e5de7bf?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                         alt="School Building" class="w-full h-64 object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+                    <div class="absolute bottom-4 left-4 text-white">
+                        <h3 class="text-xl font-bold">Main Building</h3>
+                        <p class="text-sm opacity-90">Modern infrastructure with smart classrooms</p>
+                    </div>
+                </div>
+                
+                <div class="relative overflow-hidden rounded-lg shadow-xl">
+                    <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                         alt="Sports Ground" class="w-full h-64 object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+                    <div class="absolute bottom-4 left-4 text-white">
+                        <h3 class="text-xl font-bold">Sports Facilities</h3>
+                        <p class="text-sm opacity-90">Extensive sports complex for all activities</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Academics Overview -->
+    <section id="academics" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center text-gray-800 mb-4">Academics Overview</h2>
+            <p class="text-center text-gray-600 mb-12 max-w-3xl mx-auto">
+                Our comprehensive academic programs are designed to cater to students at every stage of their educational journey
+            </p>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition">
+                    <div class="bg-gradient-to-r from-pink-500 to-purple-500 p-6">
+                        <i class="fas fa-baby text-white text-3xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-3">Pre-Primary</h3>
+                        <p class="text-gray-600 mb-4">Play-based learning for ages 3-5 with focus on early development and social skills</p>
+                        <ul class="text-sm text-gray-500 space-y-1">
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Activity-based learning</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Skill development</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Creative expression</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition">
+                    <div class="bg-gradient-to-r from-blue-500 to-cyan-500 p-6">
+                        <i class="fas fa-child text-white text-3xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-3">Primary</h3>
+                        <p class="text-gray-600 mb-4">Foundation building for grades 1-5 with emphasis on core subjects</p>
+                        <ul class="text-sm text-gray-500 space-y-1">
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Strong fundamentals</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Interactive learning</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Sports & arts</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition">
+                    <div class="bg-gradient-to-r from-green-500 to-teal-500 p-6">
+                        <i class="fas fa-book-open text-white text-3xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-3">Middle</h3>
+                        <p class="text-gray-600 mb-4">Comprehensive curriculum for grades 6-8 preparing for higher studies</p>
+                        <ul class="text-sm text-gray-500 space-y-1">
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Subject specialization</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Lab sessions</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Life skills</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition">
+                    <div class="bg-gradient-to-r from-orange-500 to-red-500 p-6">
+                        <i class="fas fa-graduation-cap text-white text-3xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-3">Senior Secondary</h3>
+                        <p class="text-gray-600 mb-4">Advanced studies for grades 9-12 with multiple stream options</p>
+                        <ul class="text-sm text-gray-500 space-y-1">
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Science/Commerce/Arts</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Competitive exam prep</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Career guidance</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sports Excellence Section -->
+    <section class="py-20 bg-gradient-to-r from-green-600 to-teal-600 text-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">Sports Excellence</h2>
+                <p class="text-xl opacity-90 max-w-3xl mx-auto">
+                    Developing champions through comprehensive sports programs
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white/10 backdrop-blur-sm rounded-lg p-6 text-center">
+                    <div class="relative overflow-hidden rounded-lg mb-4">
+                        <img src="https://images.unsplash.com/photo-1590331926238-8183c1d2e1a8?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                             alt="Athletics" class="w-full h-48 object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2">Athletics</h3>
+                    <p class="opacity-90">Track & field events with professional coaching</p>
+                </div>
+                
+                <div class="bg-white/10 backdrop-blur-sm rounded-lg p-6 text-center">
+                    <div class="relative overflow-hidden rounded-lg mb-4">
+                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                             alt="Team Sports" class="w-full h-48 object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2">Team Sports</h3>
+                    <p class="opacity-90">Basketball, football, volleyball and more</p>
+                </div>
+                
+                <div class="bg-white/10 backdrop-blur-sm rounded-lg p-6 text-center">
+                    <div class="relative overflow-hidden rounded-lg mb-4">
+                        <img src="https://images.unsplash.com/photo-1546529633-0e3a8f0d7206?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                             alt="Swimming" class="w-full h-48 object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2">Swimming</h3>
+                    <p class="opacity-90">Olympic-size swimming pool with expert trainers</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Facilities Section -->
+    <section id="facilities" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center text-gray-800 mb-4">World-Class Facilities</h2>
+            <p class="text-center text-gray-600 mb-12 max-w-3xl mx-auto">
+                State-of-the-art infrastructure designed to provide the best learning environment
+            </p>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="text-center group">
+                    <div class="bg-blue-100 rounded-full w-24 h-24 flex items-center justify-center mx-auto mb-4 group-hover:bg-blue-200 transition">
+                        <i class="fas fa-chalkboard-teacher text-blue-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Smart Classrooms</h3>
+                    <p class="text-gray-600">Interactive digital boards and multimedia learning tools</p>
+                </div>
+                <div class="text-center group">
+                    <div class="bg-green-100 rounded-full w-24 h-24 flex items-center justify-center mx-auto mb-4 group-hover:bg-green-200 transition">
+                        <i class="fas fa-flask text-green-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Modern Labs</h3>
+                    <p class="text-gray-600">Well-equipped science and computer laboratories</p>
+                </div>
+                <div class="text-center group">
+                    <div class="bg-purple-100 rounded-full w-24 h-24 flex items-center justify-center mx-auto mb-4 group-hover:bg-purple-200 transition">
+                        <i class="fas fa-book text-purple-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Digital Library</h3>
+                    <p class="text-gray-600">Extensive collection of books and e-resources</p>
+                </div>
+                <div class="text-center group">
+                    <div class="bg-orange-100 rounded-full w-24 h-24 flex items-center justify-center mx-auto mb-4 group-hover:bg-orange-200 transition">
+                        <i class="fas fa-running text-orange-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Sports Complex</h3>
+                    <p class="text-gray-600">Indoor and outdoor sports facilities for all students</p>
+                </div>
+                <div class="text-center group">
+                    <div class="bg-red-100 rounded-full w-24 h-24 flex items-center justify-center mx-auto mb-4 group-hover:bg-red-200 transition">
+                        <i class="fas fa-bus text-red-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Transport</h3>
+                    <p class="text-gray-600">GPS-enabled fleet covering all major routes</p>
+                </div>
+                <div class="text-center group">
+                    <div class="bg-teal-100 rounded-full w-24 h-24 flex items-center justify-center mx-auto mb-4 group-hover:bg-teal-200 transition">
+                        <i class="fas fa-utensils text-teal-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Cafeteria</h3>
+                    <p class="text-gray-600">Hygienic and nutritious meal options</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events & News -->
+    <section id="events" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center text-gray-800 mb-4">Events & News</h2>
+            <p class="text-center text-gray-600 mb-12 max-w-3xl mx-auto">
+                Stay updated with the latest happenings and announcements
+            </p>
+            
+            <!-- News Ticker -->
+            <div class="bg-red-600 text-white py-3 px-4 rounded-lg mb-8 overflow-hidden">
+                <div class="flex items-center">
+                    <span class="bg-red-800 px-3 py-1 rounded mr-4 text-sm font-bold">LATEST</span>
+                    <div class="overflow-hidden flex-1">
+                        <div class="whitespace-nowrap animate-scroll">
+                            🎉 Annual Sports Meet - March 15-17 | 📚 Board Exams Begin March 1 | 🏆 Science Exhibition Winners Announced | 🎭 Cultural Festival - April 5-7
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Events Carousel -->
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" 
+                         alt="Science Exhibition" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <span class="bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded">Academic</span>
+                        <h3 class="text-xl font-bold mt-2 mb-2">Science Exhibition 2024</h3>
+                        <p class="text-gray-600 text-sm mb-3">Students showcase innovative projects and scientific discoveries</p>
+                        <p class="text-gray-500 text-xs"><i class="far fa-calendar mr-2"></i>March 10, 2024</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" 
+                         alt="Sports Day" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded">Sports</span>
+                        <h3 class="text-xl font-bold mt-2 mb-2">Annual Sports Meet</h3>
+                        <p class="text-gray-600 text-sm mb-3">Three days of athletic competitions and team sports</p>
+                        <p class="text-gray-500 text-xs"><i class="far fa-calendar mr-2"></i>March 15-17, 2024</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" 
+                         alt="Cultural Fest" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <span class="bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded">Cultural</span>
+                        <h3 class="text-xl font-bold mt-2 mb-2">Spring Cultural Festival</h3>
+                        <p class="text-gray-600 text-sm mb-3">Music, dance, drama performances by students</p>
+                        <p class="text-gray-500 text-xs"><i class="far fa-calendar mr-2"></i>April 5-7, 2024</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center text-gray-800 mb-4">Our Achievements</h2>
+            <p class="text-center text-gray-600 mb-12 max-w-3xl mx-auto">
+                Celebrating excellence in academics, sports, and extracurricular activities
+            </p>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="bg-yellow-100 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-trophy text-yellow-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-2">Student Awards</h3>
+                    <p class="text-3xl font-bold text-blue-600 mb-2">150+</p>
+                    <p class="text-gray-600">National and international awards won by our students</p>
+                </div>
+                <div class="text-center">
+                    <div class="bg-green-100 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-medal text-green-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-2">Olympiads</h3>
+                    <p class="text-3xl font-bold text-blue-600 mb-2">85%</p>
+                    <p class="text-gray-600">Success rate in national and international Olympiads</p>
+                </div>
+                <div class="text-center">
+                    <div class="bg-blue-100 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-chart-line text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-2">Board Results</h3>
+                    <p class="text-3xl font-bold text-blue-600 mb-2">98.5%</p>
+                    <p class="text-gray-600">Average pass percentage in CBSE/ICSE board examinations</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Preview -->
+    <section id="gallery" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center text-gray-800 mb-4">Gallery</h2>
+            <p class="text-center text-gray-600 mb-12 max-w-3xl mx-auto">
+                Glimpses of life at Excellence School
+            </p>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="relative group overflow-hidden rounded-lg">
+                    <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" 
+                         alt="Classroom" class="w-full h-48 object-cover group-hover:scale-110 transition duration-300">
+                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition duration-300 flex items-center justify-center">
+                        <div class="text-white text-center opacity-0 group-hover:opacity-100 transition duration-300">
+                            <i class="fas fa-chalkboard text-2xl mb-2"></i>
+                            <p class="text-sm font-semibold">Smart Classrooms</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative group overflow-hidden rounded-lg">
+                    <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" 
+                         alt="Laboratory" class="w-full h-48 object-cover group-hover:scale-110 transition duration-300">
+                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition duration-300 flex items-center justify-center">
+                        <div class="text-white text-center opacity-0 group-hover:opacity-100 transition duration-300">
+                            <i class="fas fa-flask text-2xl mb-2"></i>
+                            <p class="text-sm font-semibold">Science Labs</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative group overflow-hidden rounded-lg">
+                    <img src="https://images.unsplash.com/photo-1590331926238-8183c1d2e1a8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                         alt="Sports" class="w-full h-48 object-cover group-hover:scale-110 transition duration-300">
+                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition duration-300 flex items-center justify-center">
+                        <div class="text-white text-center opacity-0 group-hover:opacity-100 transition duration-300">
+                            <i class="fas fa-running text-2xl mb-2"></i>
+                            <p class="text-sm font-semibold">Sports Complex</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative group overflow-hidden rounded-lg">
+                    <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" 
+                         alt="Library" class="w-full h-48 object-cover group-hover:scale-110 transition duration-300">
+                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition duration-300 flex items-center justify-center">
+                        <div class="text-white text-center opacity-0 group-hover:opacity-100 transition duration-300">
+                            <i class="fas fa-book text-2xl mb-2"></i>
+                            <p class="text-sm font-semibold">Library</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative group overflow-hidden rounded-lg">
+                    <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" 
+                         alt="Cultural Event" class="w-full h-48 object-cover group-hover:scale-110 transition duration-300">
+                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition duration-300 flex items-center justify-center">
+                        <div class="text-white text-center opacity-0 group-hover:opacity-100 transition duration-300">
+                            <i class="fas fa-music text-2xl mb-2"></i>
+                            <p class="text-sm font-semibold">Cultural Events</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative group overflow-hidden rounded-lg">
+                    <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" 
+                         alt="Assembly" class="w-full h-48 object-cover group-hover:scale-110 transition duration-300">
+                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition duration-300 flex items-center justify-center">
+                        <div class="text-white text-center opacity-0 group-hover:opacity-100 transition duration-300">
+                            <i class="fas fa-users text-2xl mb-2"></i>
+                            <p class="text-sm font-semibold">Assembly Hall</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative group overflow-hidden rounded-lg">
+                    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" 
+                         alt="Cafeteria" class="w-full h-48 object-cover group-hover:scale-110 transition duration-300">
+                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition duration-300 flex items-center justify-center">
+                        <div class="text-white text-center opacity-0 group-hover:opacity-100 transition duration-300">
+                            <i class="fas fa-utensils text-2xl mb-2"></i>
+                            <p class="text-sm font-semibold">Cafeteria</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative group overflow-hidden rounded-lg bg-blue-900 flex items-center justify-center">
+                    <div class="text-center text-white">
+                        <i class="fas fa-video text-3xl mb-2"></i>
+                        <p class="text-sm">Campus Tour Video</p>
+                    </div>
+                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition duration-300 flex items-center justify-center">
+                        <div class="text-white text-center opacity-0 group-hover:opacity-100 transition duration-300">
+                            <i class="fas fa-play-circle text-3xl mb-2"></i>
+                            <p class="text-sm font-semibold">Watch Tour</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-8">
+                <button class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition">
+                    View Full Gallery <i class="fas fa-arrow-right ml-2"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center text-gray-800 mb-4">Testimonials</h2>
+            <p class="text-center text-gray-600 mb-12 max-w-3xl mx-auto">
+                What parents and students say about us
+            </p>
+            <div class="relative max-w-4xl mx-auto">
+                <div class="testimonial-slider">
+                    <div class="bg-gray-50 rounded-lg p-8 text-center">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=150&q=80" 
+                             alt="Parent" class="w-20 h-20 rounded-full mx-auto mb-4">
+                        <p class="text-gray-600 italic mb-4 text-lg">
+                            "Excellence School has transformed my child's learning experience. The dedicated teachers 
+                            and modern facilities have helped her develop confidence and a love for learning."
+                        </p>
+                        <h4 class="font-bold text-gray-800">Mrs. Priya Sharma</h4>
+                        <p class="text-gray-500 text-sm">Parent of Grade 8 Student</p>
+                    </div>
+                </div>
+                <div class="flex justify-center mt-6 space-x-2">
+                    <button class="w-3 h-3 bg-blue-600 rounded-full"></button>
+                    <button class="w-3 h-3 bg-gray-300 rounded-full"></button>
+                    <button class="w-3 h-3 bg-gray-300 rounded-full"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">
+                        <i class="fas fa-graduation-cap mr-2"></i>Excellence School
+                    </h3>
+                    <p class="text-gray-400 mb-4">
+                        Empowering minds and shaping futures since 1985
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-facebook text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-linkedin text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-white transition">Home</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-white transition">About Us</a></li>
+                        <li><a href="academics.html" class="text-gray-400 hover:text-white transition">Academics</a></li>
+                        <li><a href="admissions.html" class="text-gray-400 hover:text-white transition">Admissions</a></li>
+                        <li><a href="student-life.html" class="text-gray-400 hover:text-white transition">Student Life</a></li>
+                        <li><a href="facilities.html" class="text-gray-400 hover:text-white transition">Facilities</a></li>
+                        <li><a href="events.html" class="text-gray-400 hover:text-white transition">Events</a></li>
+                        <li><a href="faculty.html" class="text-gray-400 hover:text-white transition">Faculty & Staff</a></li>
+                        <li><a href="achievements.html" class="text-gray-400 hover:text-white transition">Achievements</a></li>
+                        <li><a href="gallery.html" class="text-gray-400 hover:text-white transition">Gallery</a></li>
+                        <li><a href="portal.html" class="text-gray-400 hover:text-white transition">Portal</a></li>
+                        <li><a href="downloads.html" class="text-gray-400 hover:text-white transition">Downloads</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-white transition">Contact Us</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Career Opportunities</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Parent Portal</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Contact Info</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><i class="fas fa-map-marker-alt mr-2"></i>123 Education Street, Academic City</li>
+                        <li><i class="fas fa-phone mr-2"></i>+91 98765 43210</li>
+                        <li><i class="fas fa-envelope mr-2"></i>info@excellenceschool.edu</li>
+                        <li><i class="fas fa-clock mr-2"></i>Mon-Fri: 8:00 AM - 4:00 PM</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Location</h4>
+                    <div class="bg-gray-800 rounded-lg p-4 h-48 flex items-center justify-center">
+                        <div class="text-center">
+                            <i class="fas fa-map-marked-alt text-4xl text-blue-400 mb-2"></i>
+                            <p class="text-gray-400 text-sm">Interactive Map</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 Excellence School. All rights reserved. | Privacy Policy | Terms of Service</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky CTA Button for Mobile -->
+    <div class="fixed bottom-6 right-6 md:hidden z-40">
+        <button class="bg-orange-500 text-white px-6 py-3 rounded-full shadow-lg hover:bg-orange-600 transition transform hover:scale-105 flex items-center">
+            <i class="fas fa-user-plus mr-2"></i>
+            <span class="font-semibold">Apply Now</span>
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Mobile Menu Toggle
+        function toggleMobileMenu() {
+            const mobileMenu = document.getElementById('mobileMenu');
+            mobileMenu.classList.toggle('hidden');
+        }
+
+        // Close mobile menu when clicking outside
+        document.addEventListener('click', function(event) {
+            const mobileMenu = document.getElementById('mobileMenu');
+            const menuButton = event.target.closest('button[onclick="toggleMobileMenu()"]');
+            
+            if (!mobileMenu.contains(event.target) && !menuButton) {
+                mobileMenu.classList.add('hidden');
+            }
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    // Close mobile menu if open
+                    document.getElementById('mobileMenu').classList.add('hidden');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
